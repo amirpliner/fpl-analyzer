@@ -844,9 +844,9 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 22,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.06,
       "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
@@ -901,13 +901,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.03,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 4.5
     }
   ],
@@ -1129,13 +1129,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 82,
+      "xg": 0.06,
+      "xa": 0.05,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 5.6
     }
   ],
@@ -1186,13 +1186,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 77,
+      "xg": 0.11,
+      "xa": 0.34,
       "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
-      "points": 0,
+      "points": 1,
       "value": 5.5
     }
   ],
@@ -1243,13 +1243,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.24,
+      "xa": 0.03,
       "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 5.0
     }
   ],
@@ -1300,13 +1300,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 67,
+      "xg": 0.47,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
-      "points": 0,
+      "points": 7,
       "value": 4.9
     }
   ],
@@ -1357,14 +1357,71 @@
     },
     {
       "gw": 12,
+      "minutes": 90,
+      "xg": 0.19,
+      "xa": 0.39,
+      "ict": 0.0,
+      "opp": "IPS",
+      "was_home": false,
+      "points": 9,
+      "value": 6.2
+    }
+  ],
+  "54": [
+    {
+      "gw": 8,
+      "minutes": 81,
+      "xg": 0.0,
+      "xa": 0.0,
+      "ict": 2.0,
+      "opp": "MCI",
+      "was_home": true,
+      "points": 2,
+      "value": 5.5
+    },
+    {
+      "gw": 9,
+      "minutes": 24,
+      "xg": 0.0,
+      "xa": 0.01,
+      "ict": 0.4,
+      "opp": "FUL",
+      "was_home": true,
+      "points": 1,
+      "value": 5.5
+    },
+    {
+      "gw": 10,
+      "minutes": 12,
+      "xg": 0.0,
+      "xa": 0.0,
+      "ict": 0.3,
+      "opp": "MUN",
+      "was_home": false,
+      "points": 1,
+      "value": 5.5
+    },
+    {
+      "gw": 11,
       "minutes": 0,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
+      "opp": "SUN",
+      "was_home": true,
+      "points": 0,
+      "value": 5.5
+    },
+    {
+      "gw": 12,
+      "minutes": 77,
+      "xg": 0.31,
+      "xa": 0.07,
+      "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
-      "points": 0,
-      "value": 6.2
+      "points": 11,
+      "value": 5.5
     }
   ],
   "55": [
@@ -2212,14 +2269,71 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 7,
       "value": 5.0
+    }
+  ],
+  "85": [
+    {
+      "gw": 8,
+      "minutes": 90,
+      "xg": 0.16,
+      "xa": 0.02,
+      "ict": 7.2,
+      "opp": "HUL",
+      "was_home": false,
+      "points": 2,
+      "value": 4.9
+    },
+    {
+      "gw": 9,
+      "minutes": 90,
+      "xg": 0.0,
+      "xa": 0.0,
+      "ict": 3.0,
+      "opp": "NFO",
+      "was_home": true,
+      "points": 10,
+      "value": 4.9
+    },
+    {
+      "gw": 10,
+      "minutes": 68,
+      "xg": 0.0,
+      "xa": 0.19,
+      "ict": 3.6,
+      "opp": "BHA",
+      "was_home": false,
+      "points": 1,
+      "value": 4.9
+    },
+    {
+      "gw": 11,
+      "minutes": 90,
+      "xg": 0.0,
+      "xa": 0.01,
+      "ict": 2.0,
+      "opp": "EVE",
+      "was_home": true,
+      "points": 6,
+      "value": 4.9
+    },
+    {
+      "gw": 12,
+      "minutes": 90,
+      "xg": 0.0,
+      "xa": 0.0,
+      "ict": 0.0,
+      "opp": "MUN",
+      "was_home": false,
+      "points": 7,
+      "value": 4.9
     }
   ],
   "86": [
@@ -2269,13 +2383,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.03,
+      "xa": 0.14,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 5.5
     }
   ],
@@ -2326,13 +2440,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 90,
+      "xg": 0.66,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 14,
       "value": 4.5
     }
   ],
@@ -2383,13 +2497,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.23,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 9,
       "value": 4.5
     }
   ],
@@ -2440,71 +2554,14 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "LEE",
       "was_home": false,
-      "points": 0,
+      "points": 1,
       "value": 4.5
-    }
-  ],
-  "93": [
-    {
-      "gw": 8,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
-      "ict": 0.0,
-      "opp": "HUL",
-      "was_home": false,
-      "points": 0,
-      "value": 4.5
-    },
-    {
-      "gw": 9,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
-      "ict": 0.0,
-      "opp": "NFO",
-      "was_home": true,
-      "points": 0,
-      "value": 4.5
-    },
-    {
-      "gw": 10,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
-      "ict": 0.0,
-      "opp": "BHA",
-      "was_home": false,
-      "points": 0,
-      "value": 4.5
-    },
-    {
-      "gw": 11,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
-      "ict": 0.0,
-      "opp": "EVE",
-      "was_home": true,
-      "points": 0,
-      "value": 4.5
-    },
-    {
-      "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
-      "ict": 0.0,
-      "opp": "MUN",
-      "was_home": false,
-      "points": 0,
-      "value": 4.4
     }
   ],
   "94": [
@@ -2554,13 +2611,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 37,
+      "xg": 0.85,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 6,
       "value": 6.1
     }
   ],
@@ -2611,14 +2668,71 @@
     },
     {
       "gw": 12,
+      "minutes": 86,
+      "xg": 0.21,
+      "xa": 0.37,
+      "ict": 0.0,
+      "opp": "MUN",
+      "was_home": false,
+      "points": 14,
+      "value": 6.2
+    }
+  ],
+  "96": [
+    {
+      "gw": 8,
+      "minutes": 28,
+      "xg": 0.05,
+      "xa": 0.19,
+      "ict": 3.8,
+      "opp": "HUL",
+      "was_home": false,
+      "points": 1,
+      "value": 5.3
+    },
+    {
+      "gw": 9,
+      "minutes": 28,
+      "xg": 0.04,
+      "xa": 0.02,
+      "ict": 1.0,
+      "opp": "NFO",
+      "was_home": true,
+      "points": 1,
+      "value": 5.3
+    },
+    {
+      "gw": 10,
       "minutes": 0,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
-      "opp": "MUN",
+      "opp": "BHA",
       "was_home": false,
       "points": 0,
-      "value": 6.2
+      "value": 5.3
+    },
+    {
+      "gw": 11,
+      "minutes": 90,
+      "xg": 0.06,
+      "xa": 0.77,
+      "ict": 12.5,
+      "opp": "EVE",
+      "was_home": true,
+      "points": 3,
+      "value": 5.3
+    },
+    {
+      "gw": 12,
+      "minutes": 69,
+      "xg": 0.0,
+      "xa": 0.18,
+      "ict": 0.0,
+      "opp": "MUN",
+      "was_home": false,
+      "points": 3,
+      "value": 5.2
     }
   ],
   "98": [
@@ -2668,13 +2782,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.03,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 5.0
     }
   ],
@@ -2782,13 +2896,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 86,
+      "xg": 0.14,
+      "xa": 0.21,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 5.9
     }
   ],
@@ -2953,13 +3067,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "LEE",
       "was_home": false,
-      "points": 0,
+      "points": 2,
       "value": 4.5
     }
   ],
@@ -4150,13 +4264,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 82,
+      "xg": 0.31,
+      "xa": 0.02,
       "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
-      "points": 0,
+      "points": 2,
       "value": 7.3
     }
   ],
@@ -4264,13 +4378,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "LEE",
       "was_home": false,
-      "points": 0,
+      "points": 1,
       "value": 4.0
     }
   ],
@@ -4321,13 +4435,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "LEE",
       "was_home": false,
-      "points": 0,
+      "points": 1,
       "value": 3.9
     }
   ],
@@ -4378,9 +4492,9 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "LEE",
       "was_home": false,
@@ -4435,14 +4549,71 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 62,
+      "xg": 0.0,
+      "xa": 0.02,
+      "ict": 0.0,
+      "opp": "LEE",
+      "was_home": false,
+      "points": 2,
+      "value": 5.0
+    }
+  ],
+  "185": [
+    {
+      "gw": 8,
+      "minutes": 85,
+      "xg": 0.05,
+      "xa": 0.01,
+      "ict": 2.2,
+      "opp": "FUL",
+      "was_home": true,
+      "points": 2,
+      "value": 4.8
+    },
+    {
+      "gw": 9,
+      "minutes": 90,
+      "xg": 0.07,
+      "xa": 0.02,
+      "ict": 5.0,
+      "opp": "SUN",
+      "was_home": true,
+      "points": 6,
+      "value": 4.8
+    },
+    {
+      "gw": 10,
+      "minutes": 86,
+      "xg": 0.25,
+      "xa": 0.03,
+      "ict": 4.2,
+      "opp": "EVE",
+      "was_home": false,
+      "points": 2,
+      "value": 4.8
+    },
+    {
+      "gw": 11,
+      "minutes": 90,
+      "xg": 0.16,
+      "xa": 0.02,
+      "ict": 6.7,
+      "opp": "CRY",
+      "was_home": true,
+      "points": 7,
+      "value": 4.8
+    },
+    {
+      "gw": 12,
+      "minutes": 63,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "LEE",
       "was_home": false,
-      "points": 0,
-      "value": 5.0
+      "points": 2,
+      "value": 4.8
     }
   ],
   "194": [
@@ -4492,13 +4663,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 26,
+      "xg": 0.05,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "LEE",
       "was_home": false,
-      "points": 0,
+      "points": 1,
       "value": 5.0
     }
   ],
@@ -5119,13 +5290,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 5.5
     }
   ],
@@ -5233,13 +5404,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 90,
+      "xg": 0.04,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 4,
       "value": 5.5
     }
   ],
@@ -5290,13 +5461,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.02,
+      "xa": 0.05,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 3,
       "value": 4.6
     }
   ],
@@ -5347,13 +5518,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 88,
+      "xg": 0.23,
+      "xa": 0.03,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 6,
       "value": 6.7
     }
   ],
@@ -5461,13 +5632,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.1,
+      "xa": 0.11,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 6.0
     }
   ],
@@ -5575,13 +5746,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 16,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 5.5
     }
   ],
@@ -5632,13 +5803,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 17,
+      "xg": 0.05,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 5.0
     }
   ],
@@ -5689,13 +5860,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.16,
+      "xa": 0.24,
       "ict": 0.0,
       "opp": "LIV",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 5.7
     }
   ],
@@ -6031,13 +6202,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 90,
+      "xg": 0.02,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 3.9
     }
   ],
@@ -6088,13 +6259,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 20,
+      "xg": 0.08,
+      "xa": 0.04,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 6.1
     }
   ],
@@ -7057,13 +7228,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 3,
       "value": 4.0
     }
   ],
@@ -7114,13 +7285,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.17,
+      "xa": 0.02,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 9,
       "value": 4.0
     }
   ],
@@ -7228,13 +7399,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 73,
+      "xg": 0.04,
+      "xa": 0.03,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 5.2
     }
   ],
@@ -7285,13 +7456,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 73,
+      "xg": 0.26,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 5,
       "value": 5.4
     }
   ],
@@ -7399,13 +7570,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.59,
+      "xa": 0.04,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 5,
       "value": 4.8
     }
   ],
@@ -7456,13 +7627,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 82,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.33,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 11,
       "value": 4.5
     }
   ],
@@ -7513,13 +7684,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.21,
+      "xa": 0.11,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 6,
       "value": 4.5
     }
   ],
@@ -7570,13 +7741,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.07,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 8,
       "value": 5.2
     }
   ],
@@ -7627,13 +7798,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 20,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.09,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 6.0
     }
   ],
@@ -7684,13 +7855,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 69,
+      "xg": 0.23,
+      "xa": 0.2,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 3,
       "value": 5.8
     }
   ],
@@ -7741,14 +7912,71 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.3,
+      "xa": 0.15,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 6,
       "value": 5.3
+    }
+  ],
+  "339": [
+    {
+      "gw": 8,
+      "minutes": 1,
+      "xg": 0.32,
+      "xa": 0.0,
+      "ict": 1.7,
+      "opp": "SUN",
+      "was_home": false,
+      "points": 1,
+      "value": 4.8
+    },
+    {
+      "gw": 9,
+      "minutes": 25,
+      "xg": 0.03,
+      "xa": 0.01,
+      "ict": 0.3,
+      "opp": "BOU",
+      "was_home": false,
+      "points": 1,
+      "value": 4.8
+    },
+    {
+      "gw": 10,
+      "minutes": 90,
+      "xg": 0.08,
+      "xa": 0.15,
+      "ict": 6.3,
+      "opp": "TOT",
+      "was_home": true,
+      "points": 2,
+      "value": 4.8
+    },
+    {
+      "gw": 11,
+      "minutes": 90,
+      "xg": 0.06,
+      "xa": 0.21,
+      "ict": 6.0,
+      "opp": "CHE",
+      "was_home": false,
+      "points": 1,
+      "value": 4.8
+    },
+    {
+      "gw": 12,
+      "minutes": 69,
+      "xg": 0.59,
+      "xa": 0.21,
+      "ict": 0.0,
+      "opp": "COV",
+      "was_home": true,
+      "points": 19,
+      "value": 4.8
     }
   ],
   "345": [
@@ -7798,13 +8026,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 69,
+      "xg": 0.06,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 3,
       "value": 4.9
     }
   ],
@@ -7855,13 +8083,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 76,
+      "xg": 0.49,
+      "xa": 0.31,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 7,
       "value": 6.0
     }
   ],
@@ -7912,13 +8140,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 5.5
     }
   ],
@@ -7969,13 +8197,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.04,
+      "xa": 0.11,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 4,
       "value": 6.4
     }
   ],
@@ -8026,9 +8254,9 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 73,
+      "xg": 0.03,
+      "xa": 0.27,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
@@ -8083,13 +8311,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.08,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 5.2
     }
   ],
@@ -8140,13 +8368,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.06,
+      "xa": 0.02,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 2,
       "value": 5.1
     }
   ],
@@ -8197,13 +8425,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 88,
+      "xg": 0.23,
+      "xa": 0.23,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 7,
       "value": 7.5
     }
   ],
@@ -8311,13 +8539,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.04,
+      "xa": 0.2,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 10,
       "value": 6.7
     }
   ],
@@ -8368,13 +8596,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.2,
+      "xa": 0.19,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 2,
       "value": 5.4
     }
   ],
@@ -8425,13 +8653,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 16,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.07,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 1,
       "value": 6.5
     }
   ],
@@ -8482,13 +8710,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.64,
+      "xa": 0.23,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 2,
       "value": 9.4
     }
   ],
@@ -8596,13 +8824,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 7,
       "value": 5.1
     }
   ],
@@ -9337,7 +9565,7 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
@@ -9394,13 +9622,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 69,
+      "xg": 0.67,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 5.7
     }
   ],
@@ -9451,9 +9679,9 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.41,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
@@ -9508,13 +9736,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.45,
+      "xa": 0.02,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
-      "points": 0,
+      "points": -1,
       "value": 4.5
     }
   ],
@@ -9565,9 +9793,9 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 45,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
@@ -9622,13 +9850,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.19,
+      "xa": 0.26,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
-      "points": 0,
+      "points": 4,
       "value": 11.6
     }
   ],
@@ -9679,13 +9907,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 45,
+      "xg": 0.15,
+      "xa": 0.53,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 7.8
     }
   ],
@@ -9736,13 +9964,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 27,
+      "xg": 0.27,
+      "xa": 0.11,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 7.8
     }
   ],
@@ -9793,13 +10021,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.06,
+      "xa": 0.09,
       "ict": 0.0,
       "opp": "BRE",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 5.5
     }
   ],
@@ -10314,63 +10542,6 @@
       "was_home": false,
       "points": 0,
       "value": 5.9
-    }
-  ],
-  "465": [
-    {
-      "gw": 8,
-      "minutes": 76,
-      "xg": 0.52,
-      "xa": 0.0,
-      "ict": 7.5,
-      "opp": "CRY",
-      "was_home": false,
-      "points": 9,
-      "value": 5.8
-    },
-    {
-      "gw": 9,
-      "minutes": 90,
-      "xg": 0.05,
-      "xa": 0.01,
-      "ict": 1.8,
-      "opp": "EVE",
-      "was_home": true,
-      "points": 2,
-      "value": 5.8
-    },
-    {
-      "gw": 10,
-      "minutes": 84,
-      "xg": 0.0,
-      "xa": 0.03,
-      "ict": 2.6,
-      "opp": "FUL",
-      "was_home": false,
-      "points": 2,
-      "value": 5.8
-    },
-    {
-      "gw": 11,
-      "minutes": 90,
-      "xg": 0.0,
-      "xa": 0.16,
-      "ict": 5.5,
-      "opp": "ARS",
-      "was_home": true,
-      "points": 5,
-      "value": 5.8
-    },
-    {
-      "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
-      "ict": 0.0,
-      "opp": "BHA",
-      "was_home": false,
-      "points": 0,
-      "value": 5.8
     }
   ],
   "467": [
@@ -12415,13 +12586,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 90,
+      "xg": 0.06,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "MUN",
       "was_home": false,
-      "points": 0,
+      "points": 3,
       "value": 5.3
     }
   ],
@@ -12700,13 +12871,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 16,
+      "xg": 0.06,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 1,
       "value": 5.5
     }
   ],
@@ -12928,13 +13099,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 90,
+      "xg": 0.19,
+      "xa": 0.1,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 6,
       "value": 5.5
     }
   ],
@@ -12985,13 +13156,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 1,
       "value": 4.0
     }
   ],
@@ -13099,13 +13270,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 90,
       "xg": 0.0,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "IPS",
       "was_home": false,
-      "points": 0,
+      "points": 2,
       "value": 5.1
     }
   ],
@@ -13156,13 +13327,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
+      "minutes": 90,
+      "xg": 0.1,
       "xa": 0.0,
       "ict": 0.0,
       "opp": "COV",
       "was_home": true,
-      "points": 0,
+      "points": 8,
       "value": 4.5
     }
   ],
@@ -13327,13 +13498,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
+      "minutes": 67,
       "xg": 0.0,
-      "xa": 0.0,
+      "xa": 0.01,
       "ict": 0.0,
       "opp": "AVL",
       "was_home": true,
-      "points": 0,
+      "points": 2,
       "value": 5.0
     }
   ],
@@ -13498,13 +13669,13 @@
     },
     {
       "gw": 12,
-      "minutes": 0,
-      "xg": 0.0,
-      "xa": 0.0,
+      "minutes": 73,
+      "xg": 0.09,
+      "xa": 0.09,
       "ict": 0.0,
       "opp": "EVE",
       "was_home": false,
-      "points": 0,
+      "points": 2,
       "value": 8.1
     }
   ],
@@ -13677,6 +13848,63 @@
       "was_home": false,
       "points": 0,
       "value": 4.4
+    }
+  ],
+  "656": [
+    {
+      "gw": 8,
+      "minutes": 30,
+      "xg": 0.09,
+      "xa": 0.01,
+      "ict": 4.5,
+      "opp": "FUL",
+      "was_home": true,
+      "points": 1,
+      "value": 4.0
+    },
+    {
+      "gw": 9,
+      "minutes": 90,
+      "xg": 0.03,
+      "xa": 0.0,
+      "ict": 3.4,
+      "opp": "SUN",
+      "was_home": true,
+      "points": 4,
+      "value": 4.0
+    },
+    {
+      "gw": 10,
+      "minutes": 90,
+      "xg": 0.03,
+      "xa": 0.01,
+      "ict": 1.2,
+      "opp": "EVE",
+      "was_home": false,
+      "points": 1,
+      "value": 4.0
+    },
+    {
+      "gw": 11,
+      "minutes": 90,
+      "xg": 0.0,
+      "xa": 0.03,
+      "ict": 4.4,
+      "opp": "CRY",
+      "was_home": true,
+      "points": 3,
+      "value": 4.0
+    },
+    {
+      "gw": 12,
+      "minutes": 90,
+      "xg": 0.2,
+      "xa": 0.01,
+      "ict": 0.0,
+      "opp": "LEE",
+      "was_home": false,
+      "points": 3,
+      "value": 4.0
     }
   ]
 }

@@ -2,7 +2,7 @@
   "horizon": 3,
   "beam_width": 50,
   "from_gameweek": 12,
-  "baseline_xpts": 181.34,
+  "baseline_xpts": 182.0,
   "routes": [
     {
       "weekly_plan": [
@@ -10,13 +10,13 @@
           "week": 1,
           "transfers": [
             {
-              "out": "Rogers",
+              "out": "Gomez",
               "in": "Williams-Barnett",
-              "cost_delta": -3.9
+              "cost_delta": -0.7
             }
           ],
           "hits": 0,
-          "xi_score": 70.15,
+          "xi_score": 70.72,
           "captain": "Williams-Barnett"
         },
         {
@@ -28,13 +28,13 @@
               "cost_delta": 1.1
             },
             {
-              "out": "Gomez",
+              "out": "Rogers",
               "in": "Foden",
-              "cost_delta": 1.7
+              "cost_delta": -1.5
             }
           ],
           "hits": 0,
-          "xi_score": 76.24,
+          "xi_score": 76.42,
           "captain": "Williams-Barnett"
         },
         {
@@ -47,15 +47,15 @@
             }
           ],
           "hits": 0,
-          "xi_score": 74.0,
+          "xi_score": 74.22,
           "captain": "Williams-Barnett"
         }
       ],
       "total_transfers": 4,
       "total_hits": 0,
       "final_bank": 1.5,
-      "total_xpts": 220.39,
-      "net_gain_vs_hold": 39.05
+      "total_xpts": 221.36,
+      "net_gain_vs_hold": 39.36
     },
     {
       "weekly_plan": [
@@ -63,13 +63,13 @@
           "week": 1,
           "transfers": [
             {
-              "out": "Rogers",
+              "out": "Gomez",
               "in": "Williams-Barnett",
-              "cost_delta": -3.9
+              "cost_delta": -0.7
             }
           ],
           "hits": 0,
-          "xi_score": 70.15,
+          "xi_score": 70.72,
           "captain": "Williams-Barnett"
         },
         {
@@ -81,13 +81,13 @@
               "cost_delta": 1.1
             },
             {
-              "out": "Gomez",
+              "out": "Rogers",
               "in": "Foden",
-              "cost_delta": 1.7
+              "cost_delta": -1.5
             }
           ],
           "hits": 0,
-          "xi_score": 76.24,
+          "xi_score": 76.42,
           "captain": "Williams-Barnett"
         },
         {
@@ -100,15 +100,15 @@
             }
           ],
           "hits": 0,
-          "xi_score": 74.0,
+          "xi_score": 74.22,
           "captain": "Williams-Barnett"
         }
       ],
       "total_transfers": 4,
       "total_hits": 0,
       "final_bank": 3.7,
-      "total_xpts": 220.39,
-      "net_gain_vs_hold": 39.05
+      "total_xpts": 221.36,
+      "net_gain_vs_hold": 39.36
     },
     {
       "weekly_plan": [
@@ -116,28 +116,28 @@
           "week": 1,
           "transfers": [],
           "hits": 0,
-          "xi_score": 59.66,
+          "xi_score": 59.88,
           "captain": "Haaland"
         },
         {
           "week": 2,
           "transfers": [],
           "hits": 0,
-          "xi_score": 60.74,
+          "xi_score": 61.0,
           "captain": "Haaland"
         },
         {
           "week": 3,
           "transfers": [],
           "hits": 0,
-          "xi_score": 60.94,
+          "xi_score": 61.12,
           "captain": "De Cuyper"
         }
       ],
       "total_transfers": 0,
       "total_hits": 0,
       "final_bank": 1.8,
-      "total_xpts": 181.34,
+      "total_xpts": 182.0,
       "net_gain_vs_hold": 0.0
     }
   ]
