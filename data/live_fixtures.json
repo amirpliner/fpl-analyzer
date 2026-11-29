@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:08:32.703180+00:00",
+  "generated_at": "2026-11-29T18:35:33.306251+00:00",
   "gameweek": 12,
   "fixtures": [
     {
@@ -58,79 +58,79 @@
       "id": 114,
       "event": 12,
       "kickoff_time": "2026-11-29T12:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
-      "finished_provisional": false,
-      "minutes": 0,
+      "finished_provisional": true,
+      "minutes": 90,
       "team_h": 9,
       "team_a": 14,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 1,
+      "team_a_score": 1
     },
     {
       "id": 112,
       "event": 12,
       "kickoff_time": "2026-11-29T14:05:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
-      "finished_provisional": false,
-      "minutes": 0,
+      "finished_provisional": true,
+      "minutes": 90,
       "team_h": 5,
       "team_a": 17,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 0,
+      "team_a_score": 1
     },
     {
       "id": 113,
       "event": 12,
       "kickoff_time": "2026-11-29T14:05:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
-      "finished_provisional": false,
-      "minutes": 0,
+      "finished_provisional": true,
+      "minutes": 90,
       "team_h": 8,
       "team_a": 11,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 2,
+      "team_a_score": 3
     },
     {
       "id": 115,
       "event": 12,
       "kickoff_time": "2026-11-29T14:05:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
-      "finished_provisional": false,
-      "minutes": 0,
+      "finished_provisional": true,
+      "minutes": 90,
       "team_h": 10,
       "team_a": 3,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 1,
+      "team_a_score": 2
     },
     {
       "id": 120,
       "event": 12,
       "kickoff_time": "2026-11-29T14:05:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
-      "finished_provisional": false,
-      "minutes": 0,
+      "finished_provisional": true,
+      "minutes": 90,
       "team_h": 20,
       "team_a": 19,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 0,
+      "team_a_score": 2
     },
     {
       "id": 111,
       "event": 12,
       "kickoff_time": "2026-11-29T16:30:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
-      "finished_provisional": false,
-      "minutes": 0,
+      "finished_provisional": true,
+      "minutes": 90,
       "team_h": 1,
       "team_a": 15,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 2,
+      "team_a_score": 2
     }
   ]
 }
