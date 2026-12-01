@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "id": 561,
+      "web_name": "Anselmino",
+      "team": 6,
+      "news": "Unspecified injury - Unknown return date",
+      "news_added": "2026-12-01T14:30:05.580941Z",
+      "chance_of_playing_next_round": 0
+    },
+    {
+      "id": 21,
+      "web_name": "Nørgaard",
+      "team": 9,
+      "news": "Achilles injury - Unknown return date",
+      "news_added": "2026-12-01T14:30:05.394959Z",
+      "chance_of_playing_next_round": 0
+    },
+    {
       "id": 535,
       "web_name": "Alderete",
       "team": 20,
@@ -15,14 +31,6 @@
       "news": "Illness - 50% chance of playing",
       "news_added": "2026-11-30T16:30:06.615649Z",
       "chance_of_playing_next_round": 50
-    },
-    {
-      "id": 280,
-      "web_name": "Coyle",
-      "team": 11,
-      "news": "Thigh injury - 75% chance of playing",
-      "news_added": "2026-11-29T22:30:05.487081Z",
-      "chance_of_playing_next_round": 75
     },
     {
       "id": 130,
@@ -92,9 +100,9 @@
       "id": 634,
       "web_name": "Fernandez-Pardo",
       "team": 17,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Foot injury - Unknown return date",
       "news_added": "2026-11-29T14:30:06.094566Z",
-      "chance_of_playing_next_round": 75
+      "chance_of_playing_next_round": 0
     },
     {
       "id": 462,
@@ -108,9 +116,9 @@
       "id": 116,
       "web_name": "Dunk",
       "team": 5,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - Unknown return date",
       "news_added": "2026-11-29T14:30:05.705898Z",
-      "chance_of_playing_next_round": 75
+      "chance_of_playing_next_round": 0
     },
     {
       "id": 264,
@@ -148,17 +156,9 @@
       "id": 108,
       "web_name": "Wilson",
       "team": 4,
-      "news": "Ankle injury - 75% chance of playing",
+      "news": "Ankle injury - Expected back 5 Dec",
       "news_added": "2026-11-28T16:30:05.448452Z",
-      "chance_of_playing_next_round": 75
-    },
-    {
-      "id": 126,
-      "web_name": "O'Riley",
-      "team": 5,
-      "news": "Ankle injury - 75% chance of playing",
-      "news_added": "2026-11-27T16:00:05.751888Z",
-      "chance_of_playing_next_round": 75
+      "chance_of_playing_next_round": 0
     }
   ],
   "hot_players": [
@@ -166,81 +166,81 @@
       "id": 366,
       "web_name": "Wirtz",
       "team": 14,
-      "net_transfers": 649854,
-      "form": 9.0,
-      "owned": 22.8
-    },
-    {
-      "id": 112,
-      "web_name": "Van Hecke",
-      "team": 19,
-      "net_transfers": 239571,
-      "form": 5.7,
-      "owned": 23.9
-    },
-    {
-      "id": 453,
-      "web_name": "Barnes",
-      "team": 17,
-      "net_transfers": 229894,
-      "form": 5.0,
-      "owned": 7.7
-    },
-    {
-      "id": 480,
-      "web_name": "Gibbs-White",
-      "team": 18,
-      "net_transfers": 214481,
-      "form": 6.7,
-      "owned": 10.8
-    },
-    {
-      "id": 368,
-      "web_name": "Szoboszlai",
-      "team": 14,
-      "net_transfers": 185150,
-      "form": 6.8,
-      "owned": 16.2
+      "net_transfers": 12338,
+      "form": 8.5,
+      "owned": 25.4
     },
     {
       "id": 68,
       "web_name": "Tavernier",
       "team": 3,
-      "net_transfers": 146501,
-      "form": 7.0,
-      "owned": 35.8
+      "net_transfers": 6724,
+      "form": 5.2,
+      "owned": 36.5
+    },
+    {
+      "id": 453,
+      "web_name": "Barnes",
+      "team": 17,
+      "net_transfers": 5992,
+      "form": 4.0,
+      "owned": 8.9
     },
     {
       "id": 79,
       "web_name": "Evanilson",
       "team": 3,
-      "net_transfers": 131603,
-      "form": 7.3,
-      "owned": 29.8
+      "net_transfers": 5448,
+      "form": 5.5,
+      "owned": 30.4
     },
     {
-      "id": 362,
-      "web_name": "Jacquet",
-      "team": 14,
-      "net_transfers": 118889,
-      "form": 4.0,
-      "owned": 6.3
+      "id": 334,
+      "web_name": "Muharemović",
+      "team": 13,
+      "net_transfers": 5316,
+      "form": 5.0,
+      "owned": 9.7
     },
     {
-      "id": 379,
-      "web_name": "Isak",
+      "id": 480,
+      "web_name": "Gibbs-White",
+      "team": 18,
+      "net_transfers": 5009,
+      "form": 5.0,
+      "owned": 11.5
+    },
+    {
+      "id": 368,
+      "web_name": "Szoboszlai",
       "team": 14,
-      "net_transfers": 103009,
+      "net_transfers": 3846,
+      "form": 6.5,
+      "owned": 17.0
+    },
+    {
+      "id": 60,
+      "web_name": "Hill",
+      "team": 3,
+      "net_transfers": 3827,
+      "form": 5.5,
+      "owned": 6.1
+    },
+    {
+      "id": 112,
+      "web_name": "Van Hecke",
+      "team": 19,
+      "net_transfers": 3794,
       "form": 4.2,
-      "owned": 30.2
+      "owned": 24.8
     },
     {
-      "id": 295,
-      "web_name": "McBurnie",
-      "team": 11,
-      "net_transfers": 82720,
-      "form": 9.0,
-      "owned": 3.2
+      "id": 346,
+      "web_name": "Calvert-Lewin",
+      "team": 13,
+      "net_transfers": 3235,
+      "form": 4.5,
+      "owned": 19.7
     }
   ]
 }

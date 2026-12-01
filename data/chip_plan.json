@@ -1,6 +1,6 @@
 {
   "horizon": 8,
-  "from_gameweek": 12,
+  "from_gameweek": 13,
   "chips_used": [
     {
       "name": "wildcard",
@@ -19,21 +19,21 @@
     "recommendations": [
       {
         "event": 14,
-        "score": 15.52,
+        "score": 15.74,
         "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 15.52 נק' (סף: 12.0)"
+        "reason": "הספסל צפוי לתרום 15.74 נק' (סף: 12.0)"
       },
       {
         "event": 15,
-        "score": 15.13,
+        "score": 15.22,
         "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 15.13 נק' (סף: 12.0)"
+        "reason": "הספסל צפוי לתרום 15.22 נק' (סף: 12.0)"
       },
       {
-        "event": 19,
-        "score": 14.99,
+        "event": 20,
+        "score": 15.11,
         "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 14.99 נק' (סף: 12.0)"
+        "reason": "הספסל צפוי לתרום 15.11 נק' (סף: 12.0)"
       }
     ]
   },
@@ -65,13 +65,7 @@
   },
   "free_hit": {
     "available": false,
-    "recommendations": [
-      {
-        "event": 12,
-        "blank_players": 15,
-        "reason": "15 משחקנים בסגל שלך ללא משחק במחזור 12"
-      }
-    ]
+    "recommendations": []
   },
   "wildcard": {
     "available": true,
