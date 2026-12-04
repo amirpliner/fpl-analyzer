@@ -2,7 +2,7 @@
   "horizon": 3,
   "beam_width": 50,
   "from_gameweek": 13,
-  "baseline_xpts": 185.13,
+  "baseline_xpts": 183.52,
   "routes": [
     {
       "weekly_plan": [
@@ -11,46 +11,46 @@
           "transfers": [
             {
               "out": "Gomez",
-              "in": "Williams-Barnett",
-              "cost_delta": -0.7
+              "in": "Adli",
+              "cost_delta": -0.3
             }
           ],
           "hits": 0,
-          "xi_score": 70.82,
-          "captain": "Williams-Barnett"
+          "xi_score": 65.7,
+          "captain": "Adli"
         },
         {
           "week": 2,
           "transfers": [
             {
-              "out": "N.Jackson",
-              "in": "Mateta",
-              "cost_delta": -1.0
+              "out": "Rogers",
+              "in": "Williams-Barnett",
+              "cost_delta": -3.7
             }
           ],
           "hits": 0,
-          "xi_score": 69.6,
-          "captain": "Williams-Barnett"
+          "xi_score": 68.66,
+          "captain": "Adli"
         },
         {
           "week": 3,
           "transfers": [
             {
-              "out": "Rogers",
-              "in": "Foden",
-              "cost_delta": -1.4
+              "out": "Calvert-Lewin",
+              "in": "Mateta",
+              "cost_delta": 0.2
             }
           ],
           "hits": 0,
-          "xi_score": 74.36,
+          "xi_score": 68.19,
           "captain": "Williams-Barnett"
         }
       ],
       "total_transfers": 3,
       "total_hits": 0,
-      "final_bank": 4.1,
-      "total_xpts": 214.78,
-      "net_gain_vs_hold": 29.65
+      "final_bank": 4.8,
+      "total_xpts": 202.55,
+      "net_gain_vs_hold": 19.03
     },
     {
       "weekly_plan": [
@@ -59,46 +59,46 @@
           "transfers": [
             {
               "out": "Gomez",
-              "in": "Williams-Barnett",
-              "cost_delta": -0.7
+              "in": "Adli",
+              "cost_delta": -0.3
             }
           ],
           "hits": 0,
-          "xi_score": 70.82,
-          "captain": "Williams-Barnett"
+          "xi_score": 65.7,
+          "captain": "Adli"
         },
         {
           "week": 2,
           "transfers": [
             {
-              "out": "N.Jackson",
-              "in": "Mateta",
-              "cost_delta": -1.0
+              "out": "Rogers",
+              "in": "Williams-Barnett",
+              "cost_delta": -3.7
             }
           ],
           "hits": 0,
-          "xi_score": 69.6,
-          "captain": "Williams-Barnett"
+          "xi_score": 68.66,
+          "captain": "Adli"
         },
         {
           "week": 3,
           "transfers": [
             {
-              "out": "Rogers",
-              "in": "Dorgu",
-              "cost_delta": -2.5
+              "out": "N.Jackson",
+              "in": "Mateta",
+              "cost_delta": -0.9
             }
           ],
           "hits": 0,
-          "xi_score": 74.17,
+          "xi_score": 68.19,
           "captain": "Williams-Barnett"
         }
       ],
       "total_transfers": 3,
       "total_hits": 0,
-      "final_bank": 5.2,
-      "total_xpts": 214.59,
-      "net_gain_vs_hold": 29.46
+      "final_bank": 5.9,
+      "total_xpts": 202.55,
+      "net_gain_vs_hold": 19.03
     },
     {
       "weekly_plan": [
@@ -106,28 +106,28 @@
           "week": 1,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.88,
+          "xi_score": 61.45,
           "captain": "Haaland"
         },
         {
           "week": 2,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.68,
+          "xi_score": 61.05,
           "captain": "De Cuyper"
         },
         {
           "week": 3,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.57,
+          "xi_score": 61.02,
           "captain": "Haaland"
         }
       ],
       "total_transfers": 0,
       "total_hits": 0,
       "final_bank": 1.0,
-      "total_xpts": 185.13,
+      "total_xpts": 183.52,
       "net_gain_vs_hold": 0.0
     }
   ]
