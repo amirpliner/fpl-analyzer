@@ -2,7 +2,7 @@
   "horizon": 3,
   "beam_width": 50,
   "from_gameweek": 13,
-  "baseline_xpts": 183.52,
+  "baseline_xpts": 121.6,
   "routes": [
     {
       "weekly_plan": [
@@ -10,78 +10,17 @@
           "week": 1,
           "transfers": [
             {
-              "out": "Gomez",
+              "out": "Rogers",
               "in": "Adli",
-              "cost_delta": -0.3
+              "cost_delta": -3.3
             }
           ],
           "hits": 0,
-          "xi_score": 65.7,
-          "captain": "Adli"
+          "xi_score": 0.0,
+          "captain": "Maddison"
         },
         {
           "week": 2,
-          "transfers": [
-            {
-              "out": "Rogers",
-              "in": "Williams-Barnett",
-              "cost_delta": -3.7
-            }
-          ],
-          "hits": 0,
-          "xi_score": 68.66,
-          "captain": "Adli"
-        },
-        {
-          "week": 3,
-          "transfers": [
-            {
-              "out": "Calvert-Lewin",
-              "in": "Mateta",
-              "cost_delta": 0.2
-            }
-          ],
-          "hits": 0,
-          "xi_score": 68.19,
-          "captain": "Williams-Barnett"
-        }
-      ],
-      "total_transfers": 3,
-      "total_hits": 0,
-      "final_bank": 4.8,
-      "total_xpts": 202.55,
-      "net_gain_vs_hold": 19.03
-    },
-    {
-      "weekly_plan": [
-        {
-          "week": 1,
-          "transfers": [
-            {
-              "out": "Gomez",
-              "in": "Adli",
-              "cost_delta": -0.3
-            }
-          ],
-          "hits": 0,
-          "xi_score": 65.7,
-          "captain": "Adli"
-        },
-        {
-          "week": 2,
-          "transfers": [
-            {
-              "out": "Rogers",
-              "in": "Williams-Barnett",
-              "cost_delta": -3.7
-            }
-          ],
-          "hits": 0,
-          "xi_score": 68.66,
-          "captain": "Adli"
-        },
-        {
-          "week": 3,
           "transfers": [
             {
               "out": "N.Jackson",
@@ -90,15 +29,76 @@
             }
           ],
           "hits": 0,
-          "xi_score": 68.19,
-          "captain": "Williams-Barnett"
+          "xi_score": 69.64,
+          "captain": "Adli"
+        },
+        {
+          "week": 3,
+          "transfers": [
+            {
+              "out": "Gomez",
+              "in": "Williams-Barnett",
+              "cost_delta": -0.7
+            }
+          ],
+          "hits": 0,
+          "xi_score": 68.8,
+          "captain": "Adli"
         }
       ],
       "total_transfers": 3,
       "total_hits": 0,
       "final_bank": 5.9,
-      "total_xpts": 202.55,
-      "net_gain_vs_hold": 19.03
+      "total_xpts": 138.44,
+      "net_gain_vs_hold": 16.84
+    },
+    {
+      "weekly_plan": [
+        {
+          "week": 1,
+          "transfers": [
+            {
+              "out": "Rogers",
+              "in": "Adli",
+              "cost_delta": -3.3
+            }
+          ],
+          "hits": 0,
+          "xi_score": 0.0,
+          "captain": "Maddison"
+        },
+        {
+          "week": 2,
+          "transfers": [
+            {
+              "out": "Calvert-Lewin",
+              "in": "Mateta",
+              "cost_delta": 0.2
+            }
+          ],
+          "hits": 0,
+          "xi_score": 69.56,
+          "captain": "Adli"
+        },
+        {
+          "week": 3,
+          "transfers": [
+            {
+              "out": "Gomez",
+              "in": "Williams-Barnett",
+              "cost_delta": -0.7
+            }
+          ],
+          "hits": 0,
+          "xi_score": 68.8,
+          "captain": "Adli"
+        }
+      ],
+      "total_transfers": 3,
+      "total_hits": 0,
+      "final_bank": 4.8,
+      "total_xpts": 138.36,
+      "net_gain_vs_hold": 16.76
     },
     {
       "weekly_plan": [
@@ -106,28 +106,28 @@
           "week": 1,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.45,
-          "captain": "Haaland"
+          "xi_score": 0.0,
+          "captain": "Maddison"
         },
         {
           "week": 2,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.05,
+          "xi_score": 60.83,
           "captain": "De Cuyper"
         },
         {
           "week": 3,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.02,
+          "xi_score": 60.77,
           "captain": "Haaland"
         }
       ],
       "total_transfers": 0,
       "total_hits": 0,
       "final_bank": 1.0,
-      "total_xpts": 183.52,
+      "total_xpts": 121.6,
       "net_gain_vs_hold": 0.0
     }
   ]
