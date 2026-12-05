@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "id": 627,
+      "web_name": "Barcola",
+      "team": 14,
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-05T14:00:06.817305Z",
+      "chance_of_playing_next_round": 0
+    },
+    {
+      "id": 372,
+      "web_name": "Mac Allister",
+      "team": 14,
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-05T14:00:06.577452Z",
+      "chance_of_playing_next_round": 0
+    },
+    {
+      "id": 357,
+      "web_name": "Frimpong",
+      "team": 14,
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-05T12:30:05.588486Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
       "id": 586,
       "web_name": "Mendy",
       "team": 11,
@@ -124,7 +148,7 @@
       "id": 561,
       "web_name": "Anselmino",
       "team": 6,
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Thigh injury - Unknown return date",
       "news_added": "2026-12-01T14:30:05.580941Z",
       "chance_of_playing_next_round": 0
     },
@@ -135,112 +159,88 @@
       "news": "Achilles injury - Unknown return date",
       "news_added": "2026-12-01T14:30:05.394959Z",
       "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 535,
-      "web_name": "Alderete",
-      "team": 20,
-      "news": "Illness - 75% chance of playing",
-      "news_added": "2026-11-30T18:00:06.452930Z",
-      "chance_of_playing_next_round": 75
-    },
-    {
-      "id": 422,
-      "web_name": "Mazraoui",
-      "team": 16,
-      "news": "Illness - 75% chance of playing",
-      "news_added": "2026-11-30T16:30:06.615649Z",
-      "chance_of_playing_next_round": 75
-    },
-    {
-      "id": 542,
-      "web_name": "E.Le Fée",
-      "team": 20,
-      "news": "Knee injury - Expected back 13 Dec",
-      "news_added": "2026-11-29T17:00:06.022267Z",
-      "chance_of_playing_next_round": 0
     }
   ],
   "hot_players": [
     {
-      "id": 453,
-      "web_name": "Barnes",
-      "team": 17,
-      "net_transfers": 907060,
-      "form": 8.2,
-      "owned": 17.7
-    },
-    {
       "id": 366,
       "web_name": "Wirtz",
       "team": 14,
-      "net_transfers": 578991,
-      "form": 11.0,
-      "owned": 30.5
+      "net_transfers": 9171,
+      "form": 9.2,
+      "owned": 32.0
     },
     {
-      "id": 60,
-      "web_name": "Hill",
-      "team": 3,
-      "net_transfers": 275784,
-      "form": 7.5,
-      "owned": 9.3
-    },
-    {
-      "id": 346,
-      "web_name": "Calvert-Lewin",
-      "team": 13,
-      "net_transfers": 227884,
-      "form": 5.0,
-      "owned": 22.4
-    },
-    {
-      "id": 68,
-      "web_name": "Tavernier",
-      "team": 3,
-      "net_transfers": 180265,
-      "form": 5.5,
-      "owned": 38.3
-    },
-    {
-      "id": 79,
-      "web_name": "Evanilson",
-      "team": 3,
-      "net_transfers": 167224,
-      "form": 6.0,
-      "owned": 31.9
-    },
-    {
-      "id": 334,
-      "web_name": "Muharemović",
-      "team": 13,
-      "net_transfers": 155392,
-      "form": 5.2,
-      "owned": 11.6
+      "id": 453,
+      "web_name": "Barnes",
+      "team": 17,
+      "net_transfers": 8826,
+      "form": 6.6,
+      "owned": 19.7
     },
     {
       "id": 480,
       "web_name": "Gibbs-White",
       "team": 18,
-      "net_transfers": 152717,
-      "form": 7.0,
-      "owned": 13.0
+      "net_transfers": 3184,
+      "form": 5.6,
+      "owned": 13.3
     },
     {
-      "id": 566,
-      "web_name": "Silva",
+      "id": 60,
+      "web_name": "Hill",
       "team": 3,
-      "net_transfers": 142903,
+      "net_transfers": 1742,
       "form": 6.0,
-      "owned": 6.3
+      "owned": 9.5
     },
     {
-      "id": 449,
-      "web_name": "Hall",
-      "team": 17,
-      "net_transfers": 92018,
-      "form": 4.5,
-      "owned": 17.1
+      "id": 79,
+      "web_name": "Evanilson",
+      "team": 3,
+      "net_transfers": 1501,
+      "form": 4.8,
+      "owned": 32.3
+    },
+    {
+      "id": 368,
+      "web_name": "Szoboszlai",
+      "team": 14,
+      "net_transfers": 1484,
+      "form": 6.0,
+      "owned": 17.5
+    },
+    {
+      "id": 87,
+      "web_name": "Ajer",
+      "team": 4,
+      "net_transfers": 1458,
+      "form": 4.8,
+      "owned": 4.9
+    },
+    {
+      "id": 504,
+      "web_name": "Vuskovic",
+      "team": 5,
+      "net_transfers": 1361,
+      "form": 3.6,
+      "owned": 11.5
+    },
+    {
+      "id": 411,
+      "web_name": "Haaland",
+      "team": 15,
+      "net_transfers": 1344,
+      "form": 4.2,
+      "owned": 76.7
+    },
+    {
+      "id": 109,
+      "web_name": "Verbruggen",
+      "team": 5,
+      "net_transfers": 1308,
+      "form": 4.0,
+      "owned": 26.3
     }
   ]
 }
