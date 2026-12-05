@@ -1,68 +1,80 @@
 {
-  "gw": 12,
-  "points": 43,
-  "points_on_bench": 14,
-  "overall_rank": 2295514,
-  "rank_change": -463803,
-  "event_transfers": 2,
-  "event_transfers_cost": 4,
+  "gw": 13,
+  "points": 45,
+  "points_on_bench": 10,
+  "overall_rank": 2391450,
+  "rank_change": -95936,
+  "event_transfers": 1,
+  "event_transfers_cost": 0,
   "active_chip": null,
   "captain": {
-    "id": 166,
-    "web_name": "N.Jackson",
-    "team": "AVL",
-    "on_bench": false,
-    "is_captain": true,
-    "multiplier": 2,
-    "base_points": 2,
-    "points": 4,
-    "minutes": 82,
-    "chance_next": null
-  },
-  "best_possible_captain": {
     "id": 411,
     "web_name": "Haaland",
     "team": "MCI",
     "on_bench": false,
+    "is_captain": true,
+    "multiplier": 2,
+    "base_points": 8,
+    "points": 16,
+    "minutes": 90,
+    "chance_next": 100
+  },
+  "best_possible_captain": {
+    "id": 366,
+    "web_name": "Wirtz",
+    "team": "LIV",
+    "on_bench": false,
     "is_captain": false,
     "multiplier": 1,
-    "base_points": 9,
-    "points": 9,
+    "base_points": 10,
+    "points": 10,
     "minutes": 90,
     "chance_next": 100
   },
   "captain_verdict": "suboptimal",
   "hauls": [
     {
-      "id": 449,
-      "web_name": "Hall",
-      "team": "NEW",
+      "id": 366,
+      "web_name": "Wirtz",
+      "team": "LIV",
+      "on_bench": false,
+      "is_captain": false,
+      "multiplier": 1,
+      "base_points": 10,
+      "points": 10,
+      "minutes": 90,
+      "chance_next": 100
+    },
+    {
+      "id": 109,
+      "web_name": "Verbruggen",
+      "team": "BHA",
       "on_bench": true,
       "is_captain": false,
       "multiplier": 0,
       "base_points": 10,
       "points": 0,
       "minutes": 90,
-      "chance_next": 100
+      "chance_next": null
     },
     {
       "id": 411,
       "web_name": "Haaland",
       "team": "MCI",
       "on_bench": false,
-      "is_captain": false,
-      "multiplier": 1,
-      "base_points": 9,
-      "points": 9,
+      "is_captain": true,
+      "multiplier": 2,
+      "base_points": 8,
+      "points": 16,
       "minutes": 90,
       "chance_next": 100
     }
   ],
   "busts": [
     {
-      "id": 8,
-      "web_name": "Calafiori",
-      "team": "ARS",
+      "id": 112,
+      "web_name": "Van Hecke",
+      "team": "TOT",
       "on_bench": false,
       "is_captain": false,
       "multiplier": 1,
@@ -72,39 +84,51 @@
       "chance_next": 100
     },
     {
-      "id": 31,
-      "web_name": "Konsa",
-      "team": "ARS",
+      "id": 515,
+      "web_name": "Maddison",
+      "team": "TOT",
       "on_bench": false,
       "is_captain": false,
       "multiplier": 1,
-      "base_points": 1,
-      "points": 1,
-      "minutes": 90,
+      "base_points": 0,
+      "points": 0,
+      "minutes": 0,
       "chance_next": 100
     }
   ],
   "keep": [
     {
-      "web_name": "Haaland",
-      "reason": "הביא 9 נק' במחזור 12"
+      "web_name": "Wirtz",
+      "reason": "הביא 10 נק' במחזור 13"
     },
     {
-      "web_name": "Hall",
-      "reason": "הביא 10 נק' במחזור 12 וגם הריצה הקרובה נוחה"
+      "web_name": "Haaland",
+      "reason": "הביא 8 נק' במחזור 13"
+    },
+    {
+      "web_name": "Verbruggen",
+      "reason": "הביא 10 נק' במחזור 13"
     }
   ],
   "change": [
     {
-      "web_name": "Calafiori",
-      "reason": "רק 0 נק' במחזור 12 · ריצת משחקים קשה"
+      "web_name": "Van Hecke",
+      "reason": "רק 0 נק' במחזור 13 · ריצת משחקים קשה"
     },
     {
-      "web_name": "Konsa",
-      "reason": "רק 1 נק' במחזור 12 · ריצת משחקים קשה"
+      "web_name": "Maddison",
+      "reason": "לא שיחק · ריצת משחקים קשה"
+    },
+    {
+      "web_name": "Calafiori",
+      "reason": "לא שיחק · ריצת משחקים קשה"
     },
     {
       "web_name": "Cherki",
+      "reason": "לא שיחק · ריצת משחקים קשה"
+    },
+    {
+      "web_name": "Konsa",
       "reason": "לא שיחק · ריצת משחקים קשה"
     }
   ]
