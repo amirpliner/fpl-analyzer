@@ -18,22 +18,22 @@
     "available": true,
     "recommendations": [
       {
-        "event": 14,
-        "score": 15.97,
-        "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 15.97 נק' (סף: 12.0)"
-      },
-      {
         "event": 15,
-        "score": 15.42,
+        "score": 15.2,
         "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 15.42 נק' (סף: 12.0)"
+        "reason": "הספסל צפוי לתרום 15.2 נק' (סף: 12.0)"
       },
       {
         "event": 21,
-        "score": 15.35,
+        "score": 15.05,
         "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 15.35 נק' (סף: 12.0)"
+        "reason": "הספסל צפוי לתרום 15.05 נק' (סף: 12.0)"
+      },
+      {
+        "event": 20,
+        "score": 14.86,
+        "is_dgw": false,
+        "reason": "הספסל צפוי לתרום 14.86 נק' (סף: 12.0)"
       }
     ]
   },
@@ -48,14 +48,14 @@
         "reason": "Haaland צפוי 6.41 xPts"
       },
       {
-        "event": 14,
-        "player": "De Cuyper",
-        "score": 6.16,
+        "event": 17,
+        "player": "Haaland",
+        "score": 6.05,
         "is_dgw": false,
-        "reason": "De Cuyper צפוי 6.16 xPts"
+        "reason": "Haaland צפוי 6.05 xPts"
       },
       {
-        "event": 17,
+        "event": 18,
         "player": "Haaland",
         "score": 6.05,
         "is_dgw": false,
@@ -65,7 +65,13 @@
   },
   "free_hit": {
     "available": false,
-    "recommendations": []
+    "recommendations": [
+      {
+        "event": 14,
+        "blank_players": 15,
+        "reason": "15 משחקנים בסגל שלך ללא משחק במחזור 14"
+      }
+    ]
   },
   "wildcard": {
     "available": true,

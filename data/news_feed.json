@@ -1,6 +1,70 @@
 {
   "news": [
     {
+      "id": 419,
+      "web_name": "Martinez",
+      "team": 16,
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-07T15:00:06.115927Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 432,
+      "web_name": "Mainoo",
+      "team": 16,
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-06T21:00:06.667965Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 268,
+      "web_name": "King",
+      "team": 10,
+      "news": "Ankle injury - 75% chance of playing",
+      "news_added": "2026-12-06T17:00:06.555944Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 635,
+      "web_name": "Larsson",
+      "team": 10,
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-06T15:00:05.894880Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 593,
+      "web_name": "Dedić",
+      "team": 17,
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-06T15:00:05.854343Z",
+      "chance_of_playing_next_round": 0
+    },
+    {
+      "id": 450,
+      "web_name": "Livramento",
+      "team": 17,
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-06T14:30:06.617747Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 269,
+      "web_name": "Sessegnon",
+      "team": 10,
+      "news": "Thigh injury - 75% chance of playing",
+      "news_added": "2026-12-06T14:30:06.458086Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 257,
+      "web_name": "Bassey",
+      "team": 10,
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-06T14:30:06.430550Z",
+      "chance_of_playing_next_round": 0
+    },
+    {
       "id": 33,
       "web_name": "Mings",
       "team": 2,
@@ -12,9 +76,9 @@
       "id": 423,
       "web_name": "Shaw",
       "team": 16,
-      "news": "Unspecified injury - 50% chance of playing",
+      "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-05T22:30:06.051830Z",
-      "chance_of_playing_next_round": 50
+      "chance_of_playing_next_round": 75
     },
     {
       "id": 406,
@@ -52,9 +116,9 @@
       "id": 420,
       "web_name": "Yoro",
       "team": 16,
-      "news": "Hamstring injury - 50% chance of playing",
+      "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-12-05T17:00:06.700257Z",
-      "chance_of_playing_next_round": 50
+      "chance_of_playing_next_round": 0
     },
     {
       "id": 627,
@@ -95,70 +159,6 @@
       "news": "Knee injury - 50% chance of playing",
       "news_added": "2026-12-04T14:30:06.267186Z",
       "chance_of_playing_next_round": 50
-    },
-    {
-      "id": 343,
-      "web_name": "James",
-      "team": 13,
-      "news": "Hamstring injury - Unknown return date",
-      "news_added": "2026-12-03T17:00:06.309217Z",
-      "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 204,
-      "web_name": "Mitchell",
-      "team": 8,
-      "news": "Unspecified injury - 75% chance of playing",
-      "news_added": "2026-12-03T17:00:06.221627Z",
-      "chance_of_playing_next_round": 75
-    },
-    {
-      "id": 576,
-      "web_name": "Stroud",
-      "team": 11,
-      "news": "Calf injury - 25% chance of playing",
-      "news_added": "2026-12-03T16:30:05.584185Z",
-      "chance_of_playing_next_round": 25
-    },
-    {
-      "id": 486,
-      "web_name": "McAtee",
-      "team": 18,
-      "news": "Hamstring injury - Expected back 2 Jan",
-      "news_added": "2026-12-02T20:00:06.129898Z",
-      "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 561,
-      "web_name": "Anselmino",
-      "team": 6,
-      "news": "Thigh injury - Unknown return date",
-      "news_added": "2026-12-01T14:30:05.580941Z",
-      "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 21,
-      "web_name": "Nørgaard",
-      "team": 9,
-      "news": "Achilles injury - Unknown return date",
-      "news_added": "2026-12-01T14:30:05.394959Z",
-      "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 535,
-      "web_name": "Alderete",
-      "team": 20,
-      "news": "Illness - 75% chance of playing",
-      "news_added": "2026-11-30T18:00:06.452930Z",
-      "chance_of_playing_next_round": 75
-    },
-    {
-      "id": 542,
-      "web_name": "E.Le Fée",
-      "team": 20,
-      "news": "Knee injury - Expected back 13 Dec",
-      "news_added": "2026-11-29T17:00:06.022267Z",
-      "chance_of_playing_next_round": 0
     }
   ],
   "hot_players": [
@@ -166,81 +166,81 @@
       "id": 453,
       "web_name": "Barnes",
       "team": 17,
-      "net_transfers": 105694,
-      "form": 6.8,
-      "owned": 20.6
+      "net_transfers": 172585,
+      "form": 8.2,
+      "owned": 21.3
     },
     {
       "id": 346,
       "web_name": "Calvert-Lewin",
       "team": 13,
-      "net_transfers": 97642,
-      "form": 6.6,
-      "owned": 23.6
+      "net_transfers": 156373,
+      "form": 7.8,
+      "owned": 24.1
     },
     {
       "id": 366,
       "web_name": "Wirtz",
       "team": 14,
-      "net_transfers": 77154,
+      "net_transfers": 141222,
       "form": 9.2,
-      "owned": 32.6
+      "owned": 33.2
     },
     {
       "id": 426,
       "web_name": "B.Fernandes",
       "team": 16,
-      "net_transfers": 42467,
+      "net_transfers": 80470,
       "form": 6.6,
-      "owned": 20.0
+      "owned": 20.4
     },
     {
       "id": 428,
       "web_name": "Cunha",
       "team": 16,
-      "net_transfers": 41211,
+      "net_transfers": 80273,
       "form": 4.4,
-      "owned": 5.3
+      "owned": 5.7
     },
     {
       "id": 480,
       "web_name": "Gibbs-White",
       "team": 18,
-      "net_transfers": 39233,
+      "net_transfers": 72557,
       "form": 6.2,
-      "owned": 13.7
-    },
-    {
-      "id": 223,
-      "web_name": "Mateta",
-      "team": 8,
-      "net_transfers": 26514,
-      "form": 4.0,
-      "owned": 1.4
+      "owned": 14.0
     },
     {
       "id": 504,
       "web_name": "Vuskovic",
       "team": 5,
-      "net_transfers": 24840,
+      "net_transfers": 53556,
       "form": 5.4,
-      "owned": 11.8
+      "owned": 12.1
     },
     {
-      "id": 411,
-      "web_name": "Haaland",
-      "team": 15,
-      "net_transfers": 23280,
-      "form": 5.4,
-      "owned": 76.9
+      "id": 223,
+      "web_name": "Mateta",
+      "team": 8,
+      "net_transfers": 43663,
+      "form": 4.0,
+      "owned": 1.6
     },
     {
       "id": 183,
       "web_name": "Rudoni",
       "team": 7,
-      "net_transfers": 19191,
-      "form": 6.4,
-      "owned": 3.5
+      "net_transfers": 40129,
+      "form": 7.5,
+      "owned": 3.7
+    },
+    {
+      "id": 109,
+      "web_name": "Verbruggen",
+      "team": 5,
+      "net_transfers": 37417,
+      "form": 5.8,
+      "owned": 26.7
     }
   ]
 }
