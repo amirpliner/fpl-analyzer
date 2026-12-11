@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "id": 536,
+      "web_name": "Reinildo",
+      "team": 20,
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-11T07:30:06.365141Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 545,
+      "web_name": "Sadiki",
+      "team": 20,
+      "news": "Calf injury - 75% chance of playing",
+      "news_added": "2026-12-10T21:30:06.667726Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
       "id": 643,
       "web_name": "Chilwell",
       "team": 8,
@@ -143,22 +159,6 @@
       "news": "Knee injury - 50% chance of playing",
       "news_added": "2026-12-04T14:30:06.267186Z",
       "chance_of_playing_next_round": 50
-    },
-    {
-      "id": 343,
-      "web_name": "James",
-      "team": 13,
-      "news": "Hamstring injury - Unknown return date",
-      "news_added": "2026-12-03T17:00:06.309217Z",
-      "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 204,
-      "web_name": "Mitchell",
-      "team": 8,
-      "news": "Knee injury - 75% chance of playing",
-      "news_added": "2026-12-03T17:00:06.221627Z",
-      "chance_of_playing_next_round": 75
     }
   ],
   "hot_players": [
@@ -166,23 +166,23 @@
       "id": 453,
       "web_name": "Barnes",
       "team": 17,
-      "net_transfers": 262066,
+      "net_transfers": 282169,
       "form": 8.2,
-      "owned": 22.2
+      "owned": 22.4
     },
     {
       "id": 366,
       "web_name": "Wirtz",
       "team": 14,
-      "net_transfers": 216199,
+      "net_transfers": 233244,
       "form": 8.2,
-      "owned": 33.9
+      "owned": 34.1
     },
     {
       "id": 346,
       "web_name": "Calvert-Lewin",
       "team": 13,
-      "net_transfers": 201302,
+      "net_transfers": 208811,
       "form": 7.8,
       "owned": 24.5
     },
@@ -190,47 +190,47 @@
       "id": 480,
       "web_name": "Gibbs-White",
       "team": 18,
-      "net_transfers": 122939,
+      "net_transfers": 137574,
       "form": 6.5,
-      "owned": 14.6
+      "owned": 14.7
     },
     {
       "id": 426,
       "web_name": "B.Fernandes",
       "team": 16,
-      "net_transfers": 115392,
+      "net_transfers": 123596,
       "form": 5.8,
-      "owned": 20.9
+      "owned": 21.0
     },
     {
       "id": 428,
       "web_name": "Cunha",
       "team": 16,
-      "net_transfers": 113841,
+      "net_transfers": 121244,
       "form": 4.2,
-      "owned": 6.1
+      "owned": 6.2
     },
     {
       "id": 504,
       "web_name": "Vuskovic",
       "team": 5,
-      "net_transfers": 84741,
+      "net_transfers": 91059,
       "form": 3.8,
-      "owned": 12.4
+      "owned": 12.5
     },
     {
       "id": 223,
       "web_name": "Mateta",
       "team": 8,
-      "net_transfers": 67442,
+      "net_transfers": 75761,
       "form": 5.0,
-      "owned": 1.9
+      "owned": 2.0
     },
     {
       "id": 183,
       "web_name": "Rudoni",
       "team": 7,
-      "net_transfers": 65245,
+      "net_transfers": 70827,
       "form": 7.5,
       "owned": 4.1
     },
@@ -238,9 +238,9 @@
       "id": 106,
       "web_name": "Thiago",
       "team": 4,
-      "net_transfers": 63837,
+      "net_transfers": 70586,
       "form": 2.2,
-      "owned": 6.5
+      "owned": 6.6
     }
   ]
 }
