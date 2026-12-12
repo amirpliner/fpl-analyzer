@@ -1,6 +1,6 @@
 {
   "horizon": 8,
-  "from_gameweek": 14,
+  "from_gameweek": 15,
   "chips_used": [
     {
       "name": "wildcard",
@@ -18,22 +18,22 @@
     "available": true,
     "recommendations": [
       {
-        "event": 15,
+        "event": 21,
         "score": 15.2,
         "is_dgw": false,
         "reason": "הספסל צפוי לתרום 15.2 נק' (סף: 12.0)"
       },
       {
-        "event": 21,
-        "score": 15.05,
+        "event": 15,
+        "score": 15.19,
         "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 15.05 נק' (סף: 12.0)"
+        "reason": "הספסל צפוי לתרום 15.19 נק' (סף: 12.0)"
       },
       {
-        "event": 20,
-        "score": 14.86,
+        "event": 17,
+        "score": 15.01,
         "is_dgw": false,
-        "reason": "הספסל צפוי לתרום 14.86 נק' (סף: 12.0)"
+        "reason": "הספסל צפוי לתרום 15.01 נק' (סף: 12.0)"
       }
     ]
   },
@@ -43,35 +43,29 @@
       {
         "event": 16,
         "player": "Haaland",
-        "score": 6.41,
+        "score": 6.73,
         "is_dgw": false,
-        "reason": "Haaland צפוי 6.41 xPts"
+        "reason": "Haaland צפוי 6.73 xPts"
       },
       {
         "event": 17,
         "player": "Haaland",
-        "score": 6.05,
+        "score": 6.32,
         "is_dgw": false,
-        "reason": "Haaland צפוי 6.05 xPts"
+        "reason": "Haaland צפוי 6.32 xPts"
       },
       {
         "event": 18,
         "player": "Haaland",
-        "score": 6.05,
+        "score": 6.32,
         "is_dgw": false,
-        "reason": "Haaland צפוי 6.05 xPts"
+        "reason": "Haaland צפוי 6.32 xPts"
       }
     ]
   },
   "free_hit": {
     "available": false,
-    "recommendations": [
-      {
-        "event": 14,
-        "blank_players": 15,
-        "reason": "15 משחקנים בסגל שלך ללא משחק במחזור 14"
-      }
-    ]
+    "recommendations": []
   },
   "wildcard": {
     "available": true,

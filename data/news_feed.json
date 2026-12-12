@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "id": 170,
+      "web_name": "Emegha",
+      "team": 6,
+      "news": "Thigh injury - 75% chance of playing",
+      "news_added": "2026-12-12T18:00:05.679898Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 102,
+      "web_name": "Yarmoliuk",
+      "team": 4,
+      "news": "Concussion - 75% chance of playing",
+      "news_added": "2026-12-12T17:30:05.296008Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
+      "id": 87,
+      "web_name": "Ajer",
+      "team": 4,
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-12T14:30:05.953302Z",
+      "chance_of_playing_next_round": 75
+    },
+    {
       "id": 491,
       "web_name": "Igor Jesus",
       "team": 18,
@@ -17,28 +41,12 @@
       "chance_of_playing_next_round": 0
     },
     {
-      "id": 347,
-      "web_name": "Nmecha",
-      "team": 13,
-      "news": "Illness - 75% chance of playing",
-      "news_added": "2026-12-11T13:30:06.448669Z",
-      "chance_of_playing_next_round": 75
-    },
-    {
       "id": 337,
       "web_name": "Aaronson",
       "team": 13,
       "news": "Foot injury - Unknown return date",
       "news_added": "2026-12-11T13:30:06.410658Z",
       "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 335,
-      "web_name": "Stach",
-      "team": 13,
-      "news": "Hip injury - 75% chance of playing",
-      "news_added": "2026-12-11T13:30:06.379440Z",
-      "chance_of_playing_next_round": 75
     },
     {
       "id": 536,
@@ -105,14 +113,6 @@
       "chance_of_playing_next_round": 0
     },
     {
-      "id": 593,
-      "web_name": "Dedić",
-      "team": 17,
-      "news": "Suspended until 19 Dec",
-      "news_added": "2026-12-06T15:00:05.854343Z",
-      "chance_of_playing_next_round": 0
-    },
-    {
       "id": 450,
       "web_name": "Livramento",
       "team": 17,
@@ -126,14 +126,6 @@
       "team": 10,
       "news": "Thigh injury - Unknown return date",
       "news_added": "2026-12-06T14:30:06.458086Z",
-      "chance_of_playing_next_round": 0
-    },
-    {
-      "id": 257,
-      "web_name": "Bassey",
-      "team": 10,
-      "news": "Suspended until 19 Dec",
-      "news_added": "2026-12-06T14:30:06.430550Z",
       "chance_of_playing_next_round": 0
     },
     {
@@ -159,88 +151,96 @@
       "news": "Thigh injury - Expected back 1 Jan",
       "news_added": "2026-12-05T19:00:05.944794Z",
       "chance_of_playing_next_round": 0
+    },
+    {
+      "id": 420,
+      "web_name": "Yoro",
+      "team": 16,
+      "news": "Hamstring injury - Unknown return date",
+      "news_added": "2026-12-05T17:00:06.700257Z",
+      "chance_of_playing_next_round": 0
     }
   ],
   "hot_players": [
     {
-      "id": 453,
-      "web_name": "Barnes",
-      "team": 17,
-      "net_transfers": 435754,
-      "form": 8.2,
-      "owned": 24.0
+      "id": 346,
+      "web_name": "Calvert-Lewin",
+      "team": 13,
+      "net_transfers": 27684,
+      "form": 6.6,
+      "owned": 25.6
+    },
+    {
+      "id": 86,
+      "web_name": "Lewis-Potter",
+      "team": 4,
+      "net_transfers": 15206,
+      "form": 6.6,
+      "owned": 2.7
+    },
+    {
+      "id": 79,
+      "web_name": "Evanilson",
+      "team": 3,
+      "net_transfers": 12843,
+      "form": 3.4,
+      "owned": 30.5
+    },
+    {
+      "id": 334,
+      "web_name": "Muharemović",
+      "team": 13,
+      "net_transfers": 12548,
+      "form": 4.6,
+      "owned": 11.9
+    },
+    {
+      "id": 156,
+      "web_name": "Neto",
+      "team": 6,
+      "net_transfers": 9476,
+      "form": 6.2,
+      "owned": 3.9
+    },
+    {
+      "id": 411,
+      "web_name": "Haaland",
+      "team": 15,
+      "net_transfers": 9022,
+      "form": 6.2,
+      "owned": 77.6
     },
     {
       "id": 366,
       "web_name": "Wirtz",
       "team": 14,
-      "net_transfers": 361224,
-      "form": 8.2,
-      "owned": 35.3
+      "net_transfers": 7660,
+      "form": 7.2,
+      "owned": 36.1
     },
     {
-      "id": 346,
-      "web_name": "Calvert-Lewin",
-      "team": 13,
-      "net_transfers": 260074,
-      "form": 7.8,
-      "owned": 24.9
-    },
-    {
-      "id": 480,
-      "web_name": "Gibbs-White",
-      "team": 18,
-      "net_transfers": 251772,
-      "form": 6.5,
-      "owned": 16.0
-    },
-    {
-      "id": 426,
-      "web_name": "B.Fernandes",
-      "team": 16,
-      "net_transfers": 181127,
-      "form": 5.8,
-      "owned": 21.9
-    },
-    {
-      "id": 428,
-      "web_name": "Cunha",
-      "team": 16,
-      "net_transfers": 176300,
-      "form": 4.2,
-      "owned": 6.8
+      "id": 95,
+      "web_name": "O.Dango",
+      "team": 4,
+      "net_transfers": 7470,
+      "form": 7.0,
+      "owned": 2.0
     },
     {
       "id": 504,
       "web_name": "Vuskovic",
       "team": 5,
-      "net_transfers": 138436,
-      "form": 3.8,
-      "owned": 13.0
+      "net_transfers": 5752,
+      "form": 3.0,
+      "owned": 13.1
     },
     {
-      "id": 223,
-      "web_name": "Mateta",
-      "team": 8,
-      "net_transfers": 133532,
-      "form": 5.0,
-      "owned": 2.7
-    },
-    {
-      "id": 87,
-      "web_name": "Ajer",
-      "team": 4,
-      "net_transfers": 123842,
-      "form": 6.0,
-      "owned": 6.2
-    },
-    {
-      "id": 106,
-      "web_name": "Thiago",
-      "team": 4,
-      "net_transfers": 115531,
-      "form": 2.2,
-      "owned": 7.1
+      "id": 4,
+      "web_name": "Gabriel",
+      "team": 1,
+      "net_transfers": 5736,
+      "form": 2.8,
+      "owned": 29.2
     }
   ]
 }
