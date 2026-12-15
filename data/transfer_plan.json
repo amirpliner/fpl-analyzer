@@ -2,7 +2,7 @@
   "horizon": 3,
   "beam_width": 50,
   "from_gameweek": 15,
-  "baseline_xpts": 187.12,
+  "baseline_xpts": 124.91,
   "routes": [
     {
       "weekly_plan": [
@@ -11,94 +11,94 @@
           "transfers": [
             {
               "out": "Gomez",
-              "in": "Adli",
-              "cost_delta": -0.3
+              "in": "Hinshelwood",
+              "cost_delta": 0.8
             }
           ],
           "hits": 0,
-          "xi_score": 63.73,
-          "captain": "Adli"
+          "xi_score": 0.0,
+          "captain": "Maddison"
         },
         {
           "week": 2,
           "transfers": [
             {
-              "out": "N.Jackson",
+              "out": "Calvert-Lewin",
               "in": "Mateta",
-              "cost_delta": -0.8
+              "cost_delta": 0.0
             }
           ],
           "hits": 0,
-          "xi_score": 68.99,
-          "captain": "Adli"
+          "xi_score": 68.26,
+          "captain": "Mateta"
         },
         {
           "week": 3,
           "transfers": [
             {
-              "out": "Barnes",
-              "in": "Foden",
-              "cost_delta": 0.4
+              "out": "Hall",
+              "in": "Pedro Porro",
+              "cost_delta": 0.1
             }
           ],
           "hits": 0,
-          "xi_score": 69.61,
-          "captain": "Adli"
+          "xi_score": 69.96,
+          "captain": "Hinshelwood"
         }
       ],
       "total_transfers": 3,
       "total_hits": 0,
-      "final_bank": 3.0,
-      "total_xpts": 202.33,
-      "net_gain_vs_hold": 15.21
+      "final_bank": 1.4,
+      "total_xpts": 138.22,
+      "net_gain_vs_hold": 13.31
     },
     {
       "weekly_plan": [
         {
           "week": 1,
-          "transfers": [
-            {
-              "out": "Rogers",
-              "in": "Adli",
-              "cost_delta": -3.2
-            }
-          ],
-          "hits": 0,
-          "xi_score": 63.76,
-          "captain": "Adli"
-        },
-        {
-          "week": 2,
           "transfers": [
             {
               "out": "Gomez",
-              "in": "Foden",
-              "cost_delta": 1.7
+              "in": "Hinshelwood",
+              "cost_delta": 0.8
             }
           ],
           "hits": 0,
-          "xi_score": 68.95,
-          "captain": "Adli"
+          "xi_score": 0.0,
+          "captain": "Maddison"
+        },
+        {
+          "week": 2,
+          "transfers": [
+            {
+              "out": "Calvert-Lewin",
+              "in": "Mateta",
+              "cost_delta": 0.0
+            }
+          ],
+          "hits": 0,
+          "xi_score": 68.26,
+          "captain": "Mateta"
         },
         {
           "week": 3,
           "transfers": [
             {
-              "out": "N.Jackson",
-              "in": "Mateta",
-              "cost_delta": -0.8
+              "out": "Van Hecke",
+              "in": "Pedro Porro",
+              "cost_delta": 0.0
             }
           ],
           "hits": 0,
-          "xi_score": 69.27,
-          "captain": "Adli"
+          "xi_score": 69.96,
+          "captain": "Hinshelwood"
         }
       ],
       "total_transfers": 3,
       "total_hits": 0,
-      "final_bank": 4.6,
-      "total_xpts": 201.98,
-      "net_gain_vs_hold": 14.86
+      "final_bank": 1.5,
+      "total_xpts": 138.22,
+      "net_gain_vs_hold": 13.31
     },
     {
       "weekly_plan": [
@@ -106,14 +106,14 @@
           "week": 1,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.63,
-          "captain": "Haaland"
+          "xi_score": 0.0,
+          "captain": "Maddison"
         },
         {
           "week": 2,
           "transfers": [],
           "hits": 0,
-          "xi_score": 62.74,
+          "xi_score": 62.16,
           "captain": "Haaland"
         },
         {
@@ -127,7 +127,7 @@
       "total_transfers": 0,
       "total_hits": 0,
       "final_bank": 2.3,
-      "total_xpts": 187.12,
+      "total_xpts": 124.91,
       "net_gain_vs_hold": 0.0
     }
   ]

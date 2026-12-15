@@ -13,24 +13,17 @@
       "is_captain": false,
       "is_vice": false,
       "on_bench": false,
-      "form": 4.6,
-      "total_points": 80,
-      "ppm": 16.33,
-      "ownership": 27.3,
+      "form": 5.0,
+      "total_points": 82,
+      "ppm": 16.73,
+      "ownership": 27.6,
       "is_differential": false,
       "xgi_per_90": 0.02,
-      "xgc_per_90": 1.4,
+      "xgc_per_90": 1.35,
       "starts_per_90": 1.0,
       "chance_next": null,
       "prior_season_fallback": null,
       "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "EVE",
-          "opponent_id": 9,
-          "is_home": true,
-          "difficulty": 3
-        },
         {
           "event": 16,
           "opponent": "IPS",
@@ -43,7 +36,7 @@
           "opponent": "FUL",
           "opponent_id": 10,
           "is_home": false,
-          "difficulty": 3
+          "difficulty": 2
         },
         {
           "event": 18,
@@ -57,15 +50,148 @@
           "opponent": "MUN",
           "opponent_id": 16,
           "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 20,
+          "opponent": "BOU",
+          "opponent_id": 3,
+          "is_home": true,
           "difficulty": 3
         }
       ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.8,
-      "minutes_trend": "down",
-      "avg_minutes_last3": 60.0,
+      "has_easy_run": true,
+      "avg_fdr_next5": 2.4,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 90.0,
       "injury": null,
       "is_dead": false
+    },
+    {
+      "id": 115,
+      "web_name": "De Cuyper",
+      "team": "BHA",
+      "position": 2,
+      "price": 5.7,
+      "is_captain": false,
+      "is_vice": false,
+      "on_bench": false,
+      "form": 3.2,
+      "total_points": 91,
+      "ppm": 15.96,
+      "ownership": 53.4,
+      "is_differential": false,
+      "xgi_per_90": 0.47,
+      "xgc_per_90": 1.37,
+      "starts_per_90": 1.1,
+      "chance_next": null,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "IPS",
+          "opponent_id": 12,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 17,
+          "opponent": "FUL",
+          "opponent_id": 10,
+          "is_home": false,
+          "difficulty": 2
+        },
+        {
+          "event": 18,
+          "opponent": "TOT",
+          "opponent_id": 19,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 19,
+          "opponent": "MUN",
+          "opponent_id": 16,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 20,
+          "opponent": "BOU",
+          "opponent_id": 3,
+          "is_home": true,
+          "difficulty": 3
+        }
+      ],
+      "has_easy_run": true,
+      "avg_fdr_next5": 2.4,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 75.3,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 8,
+      "web_name": "Calafiori",
+      "team": "ARS",
+      "position": 2,
+      "price": 5.6,
+      "is_captain": false,
+      "is_vice": false,
+      "on_bench": false,
+      "form": 1.6,
+      "total_points": 65,
+      "ppm": 11.61,
+      "ownership": 40.4,
+      "is_differential": false,
+      "xgi_per_90": 0.21,
+      "xgc_per_90": 0.97,
+      "starts_per_90": 1.13,
+      "chance_next": 100,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "MUN",
+          "opponent_id": 16,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 17,
+          "opponent": "CRY",
+          "opponent_id": 8,
+          "is_home": false,
+          "difficulty": 2
+        },
+        {
+          "event": 18,
+          "opponent": "FUL",
+          "opponent_id": 10,
+          "is_home": false,
+          "difficulty": 2
+        },
+        {
+          "event": 19,
+          "opponent": "IPS",
+          "opponent_id": 12,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 20,
+          "opponent": "BRE",
+          "opponent_id": 4,
+          "is_home": true,
+          "difficulty": 3
+        }
+      ],
+      "has_easy_run": true,
+      "avg_fdr_next5": 2.2,
+      "minutes_trend": "up",
+      "avg_minutes_last3": 43.3,
+      "injury": null,
+      "is_dead": true
     },
     {
       "id": 449,
@@ -79,7 +205,7 @@
       "form": 5.0,
       "total_points": 71,
       "ppm": 13.65,
-      "ownership": 17.5,
+      "ownership": 17.6,
       "is_differential": false,
       "xgi_per_90": 0.14,
       "xgc_per_90": 1.55,
@@ -87,13 +213,6 @@
       "chance_next": 100,
       "prior_season_fallback": null,
       "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "IPS",
-          "opponent_id": 12,
-          "is_home": false,
-          "difficulty": 2
-        },
         {
           "event": 16,
           "opponent": "BRE",
@@ -113,7 +232,7 @@
           "opponent": "NFO",
           "opponent_id": 18,
           "is_home": true,
-          "difficulty": 3
+          "difficulty": 2
         },
         {
           "event": 19,
@@ -121,6 +240,13 @@
           "opponent_id": 6,
           "is_home": false,
           "difficulty": 4
+        },
+        {
+          "event": 20,
+          "opponent": "MUN",
+          "opponent_id": 16,
+          "is_home": false,
+          "difficulty": 3
         }
       ],
       "has_easy_run": false,
@@ -131,32 +257,214 @@
       "is_dead": false
     },
     {
-      "id": 112,
-      "web_name": "Van Hecke",
-      "team": "TOT",
-      "position": 2,
-      "price": 5.3,
+      "id": 453,
+      "web_name": "Barnes",
+      "team": "NEW",
+      "position": 3,
+      "price": 6.5,
+      "is_captain": false,
+      "is_vice": true,
+      "on_bench": false,
+      "form": 7.2,
+      "total_points": 80,
+      "ppm": 12.31,
+      "ownership": 24.3,
+      "is_differential": false,
+      "xgi_per_90": 0.44,
+      "xgc_per_90": 1.54,
+      "starts_per_90": 1.02,
+      "chance_next": null,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "BRE",
+          "opponent_id": 4,
+          "is_home": false,
+          "difficulty": 4
+        },
+        {
+          "event": 17,
+          "opponent": "MCI",
+          "opponent_id": 15,
+          "is_home": true,
+          "difficulty": 4
+        },
+        {
+          "event": 18,
+          "opponent": "NFO",
+          "opponent_id": 18,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 19,
+          "opponent": "CHE",
+          "opponent_id": 6,
+          "is_home": false,
+          "difficulty": 4
+        },
+        {
+          "event": 20,
+          "opponent": "MUN",
+          "opponent_id": 16,
+          "is_home": false,
+          "difficulty": 3
+        }
+      ],
+      "has_easy_run": false,
+      "avg_fdr_next5": 3.4,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 85.0,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 127,
+      "web_name": "Gomez",
+      "team": "BHA",
+      "position": 3,
+      "price": 5.0,
       "is_captain": false,
       "is_vice": false,
       "on_bench": false,
-      "form": 3.0,
-      "total_points": 72,
-      "ppm": 13.58,
-      "ownership": 24.6,
+      "form": 4.4,
+      "total_points": 73,
+      "ppm": 14.6,
+      "ownership": 4.3,
+      "is_differential": true,
+      "xgi_per_90": 0.35,
+      "xgc_per_90": 1.29,
+      "starts_per_90": 1.07,
+      "chance_next": null,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "IPS",
+          "opponent_id": 12,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 17,
+          "opponent": "FUL",
+          "opponent_id": 10,
+          "is_home": false,
+          "difficulty": 2
+        },
+        {
+          "event": 18,
+          "opponent": "TOT",
+          "opponent_id": 19,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 19,
+          "opponent": "MUN",
+          "opponent_id": 16,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 20,
+          "opponent": "BOU",
+          "opponent_id": 3,
+          "is_home": true,
+          "difficulty": 3
+        }
+      ],
+      "has_easy_run": true,
+      "avg_fdr_next5": 2.4,
+      "minutes_trend": "up",
+      "avg_minutes_last3": 82.3,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 366,
+      "web_name": "Wirtz",
+      "team": "LIV",
+      "position": 3,
+      "price": 8.1,
+      "is_captain": true,
+      "is_vice": false,
+      "on_bench": false,
+      "form": 7.2,
+      "total_points": 82,
+      "ppm": 10.12,
+      "ownership": 36.5,
       "is_differential": false,
-      "xgi_per_90": 0.2,
-      "xgc_per_90": 1.08,
-      "starts_per_90": 1.04,
+      "xgi_per_90": 0.51,
+      "xgc_per_90": 1.22,
+      "starts_per_90": 1.1,
       "chance_next": 100,
       "prior_season_fallback": null,
       "fixture_run": [
         {
-          "event": 15,
+          "event": 16,
+          "opponent": "TOT",
+          "opponent_id": 19,
+          "is_home": true,
+          "difficulty": 3
+        },
+        {
+          "event": 17,
           "opponent": "HUL",
           "opponent_id": 11,
           "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 18,
+          "opponent": "AVL",
+          "opponent_id": 2,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 19,
+          "opponent": "COV",
+          "opponent_id": 7,
+          "is_home": true,
           "difficulty": 2
         },
+        {
+          "event": 20,
+          "opponent": "SUN",
+          "opponent_id": 20,
+          "is_home": false,
+          "difficulty": 3
+        }
+      ],
+      "has_easy_run": false,
+      "avg_fdr_next5": 2.8,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 87.3,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 515,
+      "web_name": "Maddison",
+      "team": "TOT",
+      "position": 3,
+      "price": 6.2,
+      "is_captain": false,
+      "is_vice": false,
+      "on_bench": false,
+      "form": 4.4,
+      "total_points": 36,
+      "ppm": 5.81,
+      "ownership": 1.5,
+      "is_differential": true,
+      "xgi_per_90": 0.52,
+      "xgc_per_90": 0.95,
+      "starts_per_90": 1.14,
+      "chance_next": 100,
+      "prior_season_fallback": null,
+      "fixture_run": [
         {
           "event": 16,
           "opponent": "LIV",
@@ -184,138 +492,19 @@
           "opponent_id": 15,
           "is_home": false,
           "difficulty": 5
+        },
+        {
+          "event": 20,
+          "opponent": "FUL",
+          "opponent_id": 10,
+          "is_home": false,
+          "difficulty": 2
         }
       ],
       "has_easy_run": false,
       "avg_fdr_next5": 3.6,
-      "minutes_trend": "down",
-      "avg_minutes_last3": 45.0,
-      "injury": null,
-      "is_dead": false
-    },
-    {
-      "id": 115,
-      "web_name": "De Cuyper",
-      "team": "BHA",
-      "position": 2,
-      "price": 5.7,
-      "is_captain": false,
-      "is_vice": false,
-      "on_bench": false,
-      "form": 2.8,
-      "total_points": 89,
-      "ppm": 15.61,
-      "ownership": 53.1,
-      "is_differential": false,
-      "xgi_per_90": 0.48,
-      "xgc_per_90": 1.42,
-      "starts_per_90": 1.11,
-      "chance_next": null,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "EVE",
-          "opponent_id": 9,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 16,
-          "opponent": "IPS",
-          "opponent_id": 12,
-          "is_home": true,
-          "difficulty": 2
-        },
-        {
-          "event": 17,
-          "opponent": "FUL",
-          "opponent_id": 10,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 18,
-          "opponent": "TOT",
-          "opponent_id": 19,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 19,
-          "opponent": "MUN",
-          "opponent_id": 16,
-          "is_home": true,
-          "difficulty": 3
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.8,
-      "minutes_trend": "down",
-      "avg_minutes_last3": 45.3,
-      "injury": null,
-      "is_dead": false
-    },
-    {
-      "id": 127,
-      "web_name": "Gomez",
-      "team": "BHA",
-      "position": 3,
-      "price": 5.1,
-      "is_captain": false,
-      "is_vice": false,
-      "on_bench": false,
-      "form": 2.2,
-      "total_points": 62,
-      "ppm": 12.16,
-      "ownership": 4.1,
-      "is_differential": true,
-      "xgi_per_90": 0.33,
-      "xgc_per_90": 1.33,
-      "starts_per_90": 1.07,
-      "chance_next": null,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "EVE",
-          "opponent_id": 9,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 16,
-          "opponent": "IPS",
-          "opponent_id": 12,
-          "is_home": true,
-          "difficulty": 2
-        },
-        {
-          "event": 17,
-          "opponent": "FUL",
-          "opponent_id": 10,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 18,
-          "opponent": "TOT",
-          "opponent_id": 19,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 19,
-          "opponent": "MUN",
-          "opponent_id": 16,
-          "is_home": true,
-          "difficulty": 3
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.8,
-      "minutes_trend": "down",
-      "avg_minutes_last3": 52.3,
+      "minutes_trend": "up",
+      "avg_minutes_last3": 49.7,
       "injury": null,
       "is_dead": false
     },
@@ -331,21 +520,14 @@
       "form": 4.4,
       "total_points": 74,
       "ppm": 9.25,
-      "ownership": 40.4,
+      "ownership": 41.1,
       "is_differential": false,
       "xgi_per_90": 0.42,
-      "xgc_per_90": 1.64,
+      "xgc_per_90": 1.62,
       "starts_per_90": 1.02,
       "chance_next": null,
       "prior_season_fallback": null,
       "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "MCI",
-          "opponent_id": 15,
-          "is_home": false,
-          "difficulty": 5
-        },
         {
           "event": 16,
           "opponent": "AVL",
@@ -373,9 +555,268 @@
           "opponent_id": 17,
           "is_home": true,
           "difficulty": 3
+        },
+        {
+          "event": 20,
+          "opponent": "CRY",
+          "opponent_id": 8,
+          "is_home": false,
+          "difficulty": 2
         }
       ],
       "has_easy_run": true,
+      "avg_fdr_next5": 2.4,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 90.0,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 411,
+      "web_name": "Haaland",
+      "team": "MCI",
+      "position": 4,
+      "price": 15.8,
+      "is_captain": false,
+      "is_vice": false,
+      "on_bench": false,
+      "form": 6.2,
+      "total_points": 101,
+      "ppm": 6.39,
+      "ownership": 78.0,
+      "is_differential": false,
+      "xgi_per_90": 0.84,
+      "xgc_per_90": 1.32,
+      "starts_per_90": 1.01,
+      "chance_next": 100,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "HUL",
+          "opponent_id": 11,
+          "is_home": true,
+          "difficulty": 3
+        },
+        {
+          "event": 17,
+          "opponent": "NEW",
+          "opponent_id": 17,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 18,
+          "opponent": "EVE",
+          "opponent_id": 9,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 19,
+          "opponent": "TOT",
+          "opponent_id": 19,
+          "is_home": true,
+          "difficulty": 3
+        },
+        {
+          "event": 20,
+          "opponent": "LEE",
+          "opponent_id": 13,
+          "is_home": false,
+          "difficulty": 4
+        }
+      ],
+      "has_easy_run": false,
+      "avg_fdr_next5": 3.2,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 90.0,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 166,
+      "web_name": "N.Jackson",
+      "team": "AVL",
+      "position": 4,
+      "price": 7.1,
+      "is_captain": false,
+      "is_vice": false,
+      "on_bench": false,
+      "form": 5.4,
+      "total_points": 81,
+      "ppm": 11.41,
+      "ownership": 31.6,
+      "is_differential": false,
+      "xgi_per_90": 0.63,
+      "xgc_per_90": 1.21,
+      "starts_per_90": 1.15,
+      "chance_next": null,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "CHE",
+          "opponent_id": 6,
+          "is_home": false,
+          "difficulty": 4
+        },
+        {
+          "event": 17,
+          "opponent": "LEE",
+          "opponent_id": 13,
+          "is_home": true,
+          "difficulty": 3
+        },
+        {
+          "event": 18,
+          "opponent": "LIV",
+          "opponent_id": 14,
+          "is_home": true,
+          "difficulty": 4
+        },
+        {
+          "event": 19,
+          "opponent": "BOU",
+          "opponent_id": 3,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 20,
+          "opponent": "EVE",
+          "opponent_id": 9,
+          "is_home": false,
+          "difficulty": 3
+        }
+      ],
+      "has_easy_run": false,
+      "avg_fdr_next5": 3.4,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 74.0,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 1,
+      "web_name": "Raya",
+      "team": "ARS",
+      "position": 1,
+      "price": 6.2,
+      "is_captain": false,
+      "is_vice": false,
+      "on_bench": true,
+      "form": 2.0,
+      "total_points": 70,
+      "ppm": 11.29,
+      "ownership": 42.6,
+      "is_differential": false,
+      "xgi_per_90": 0.0,
+      "xgc_per_90": 1.0,
+      "starts_per_90": 1.02,
+      "chance_next": 100,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "MUN",
+          "opponent_id": 16,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 17,
+          "opponent": "CRY",
+          "opponent_id": 8,
+          "is_home": false,
+          "difficulty": 2
+        },
+        {
+          "event": 18,
+          "opponent": "FUL",
+          "opponent_id": 10,
+          "is_home": false,
+          "difficulty": 2
+        },
+        {
+          "event": 19,
+          "opponent": "IPS",
+          "opponent_id": 12,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 20,
+          "opponent": "BRE",
+          "opponent_id": 4,
+          "is_home": true,
+          "difficulty": 3
+        }
+      ],
+      "has_easy_run": true,
+      "avg_fdr_next5": 2.2,
+      "minutes_trend": "flat",
+      "avg_minutes_last3": 90.0,
+      "injury": null,
+      "is_dead": false
+    },
+    {
+      "id": 346,
+      "web_name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": 4,
+      "price": 6.4,
+      "is_captain": false,
+      "is_vice": false,
+      "on_bench": true,
+      "form": 6.6,
+      "total_points": 72,
+      "ppm": 11.25,
+      "ownership": 26.7,
+      "is_differential": false,
+      "xgi_per_90": 0.57,
+      "xgc_per_90": 1.11,
+      "starts_per_90": 1.04,
+      "chance_next": 100,
+      "prior_season_fallback": null,
+      "fixture_run": [
+        {
+          "event": 16,
+          "opponent": "FUL",
+          "opponent_id": 10,
+          "is_home": true,
+          "difficulty": 2
+        },
+        {
+          "event": 17,
+          "opponent": "AVL",
+          "opponent_id": 2,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 18,
+          "opponent": "HUL",
+          "opponent_id": 11,
+          "is_home": false,
+          "difficulty": 3
+        },
+        {
+          "event": 19,
+          "opponent": "EVE",
+          "opponent_id": 9,
+          "is_home": true,
+          "difficulty": 3
+        },
+        {
+          "event": 20,
+          "opponent": "MCI",
+          "opponent_id": 15,
+          "is_home": true,
+          "difficulty": 4
+        }
+      ],
+      "has_easy_run": false,
       "avg_fdr_next5": 3.0,
       "minutes_trend": "flat",
       "avg_minutes_last3": 90.0,
@@ -383,158 +824,25 @@
       "is_dead": false
     },
     {
-      "id": 366,
-      "web_name": "Wirtz",
-      "team": "LIV",
-      "position": 3,
-      "price": 8.0,
-      "is_captain": true,
-      "is_vice": false,
-      "on_bench": false,
-      "form": 7.2,
-      "total_points": 82,
-      "ppm": 10.25,
-      "ownership": 36.1,
-      "is_differential": false,
-      "xgi_per_90": 0.51,
-      "xgc_per_90": 1.22,
-      "starts_per_90": 1.1,
-      "chance_next": 100,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "LEE",
-          "opponent_id": 13,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 16,
-          "opponent": "TOT",
-          "opponent_id": 19,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 17,
-          "opponent": "HUL",
-          "opponent_id": 11,
-          "is_home": false,
-          "difficulty": 2
-        },
-        {
-          "event": 18,
-          "opponent": "AVL",
-          "opponent_id": 2,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 19,
-          "opponent": "COV",
-          "opponent_id": 7,
-          "is_home": true,
-          "difficulty": 2
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.6,
-      "minutes_trend": "flat",
-      "avg_minutes_last3": 87.3,
-      "injury": null,
-      "is_dead": false
-    },
-    {
-      "id": 453,
-      "web_name": "Barnes",
-      "team": "NEW",
-      "position": 3,
-      "price": 6.4,
-      "is_captain": false,
-      "is_vice": true,
-      "on_bench": false,
-      "form": 7.2,
-      "total_points": 80,
-      "ppm": 12.5,
-      "ownership": 24.5,
-      "is_differential": false,
-      "xgi_per_90": 0.44,
-      "xgc_per_90": 1.54,
-      "starts_per_90": 1.02,
-      "chance_next": null,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "IPS",
-          "opponent_id": 12,
-          "is_home": false,
-          "difficulty": 2
-        },
-        {
-          "event": 16,
-          "opponent": "BRE",
-          "opponent_id": 4,
-          "is_home": false,
-          "difficulty": 4
-        },
-        {
-          "event": 17,
-          "opponent": "MCI",
-          "opponent_id": 15,
-          "is_home": true,
-          "difficulty": 4
-        },
-        {
-          "event": 18,
-          "opponent": "NFO",
-          "opponent_id": 18,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 19,
-          "opponent": "CHE",
-          "opponent_id": 6,
-          "is_home": false,
-          "difficulty": 4
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 3.4,
-      "minutes_trend": "flat",
-      "avg_minutes_last3": 85.0,
-      "injury": null,
-      "is_dead": false
-    },
-    {
-      "id": 515,
-      "web_name": "Maddison",
+      "id": 112,
+      "web_name": "Van Hecke",
       "team": "TOT",
-      "position": 3,
-      "price": 6.2,
+      "position": 2,
+      "price": 5.3,
       "is_captain": false,
       "is_vice": false,
-      "on_bench": false,
-      "form": 4.0,
-      "total_points": 34,
-      "ppm": 5.48,
-      "ownership": 1.5,
-      "is_differential": true,
-      "xgi_per_90": 0.41,
-      "xgc_per_90": 0.85,
-      "starts_per_90": 1.14,
-      "chance_next": 100,
+      "on_bench": true,
+      "form": 3.0,
+      "total_points": 72,
+      "ppm": 13.58,
+      "ownership": 23.6,
+      "is_differential": false,
+      "xgi_per_90": 0.2,
+      "xgc_per_90": 1.08,
+      "starts_per_90": 1.04,
+      "chance_next": 75,
       "prior_season_fallback": null,
       "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "HUL",
-          "opponent_id": 11,
-          "is_home": false,
-          "difficulty": 2
-        },
         {
           "event": 16,
           "opponent": "LIV",
@@ -562,343 +870,39 @@
           "opponent_id": 15,
           "is_home": false,
           "difficulty": 5
+        },
+        {
+          "event": 20,
+          "opponent": "FUL",
+          "opponent_id": 10,
+          "is_home": false,
+          "difficulty": 2
         }
       ],
       "has_easy_run": false,
       "avg_fdr_next5": 3.6,
-      "minutes_trend": "flat",
-      "avg_minutes_last3": 23.3,
-      "injury": null,
-      "is_dead": true
-    },
-    {
-      "id": 411,
-      "web_name": "Haaland",
-      "team": "MCI",
-      "position": 4,
-      "price": 15.8,
-      "is_captain": false,
-      "is_vice": false,
-      "on_bench": false,
-      "form": 6.2,
-      "total_points": 101,
-      "ppm": 6.39,
-      "ownership": 77.6,
-      "is_differential": false,
-      "xgi_per_90": 0.86,
-      "xgc_per_90": 1.32,
-      "starts_per_90": 1.01,
-      "chance_next": 100,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "CHE",
-          "opponent_id": 6,
-          "is_home": true,
-          "difficulty": 4
-        },
-        {
-          "event": 16,
-          "opponent": "HUL",
-          "opponent_id": 11,
-          "is_home": true,
-          "difficulty": 2
-        },
-        {
-          "event": 17,
-          "opponent": "NEW",
-          "opponent_id": 17,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 18,
-          "opponent": "EVE",
-          "opponent_id": 9,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 19,
-          "opponent": "TOT",
-          "opponent_id": 19,
-          "is_home": true,
-          "difficulty": 3
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 3.0,
-      "minutes_trend": "flat",
-      "avg_minutes_last3": 90.0,
-      "injury": null,
-      "is_dead": false
-    },
-    {
-      "id": 166,
-      "web_name": "N.Jackson",
-      "team": "AVL",
-      "position": 4,
-      "price": 7.1,
-      "is_captain": false,
-      "is_vice": false,
-      "on_bench": false,
-      "form": 1.4,
-      "total_points": 61,
-      "ppm": 8.59,
-      "ownership": 31.5,
-      "is_differential": false,
-      "xgi_per_90": 0.49,
-      "xgc_per_90": 1.24,
-      "starts_per_90": 1.16,
-      "chance_next": null,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "COV",
-          "opponent_id": 7,
-          "is_home": false,
-          "difficulty": 2
-        },
-        {
-          "event": 16,
-          "opponent": "CHE",
-          "opponent_id": 6,
-          "is_home": false,
-          "difficulty": 4
-        },
-        {
-          "event": 17,
-          "opponent": "LEE",
-          "opponent_id": 13,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 18,
-          "opponent": "LIV",
-          "opponent_id": 14,
-          "is_home": true,
-          "difficulty": 4
-        },
-        {
-          "event": 19,
-          "opponent": "BOU",
-          "opponent_id": 3,
-          "is_home": false,
-          "difficulty": 4
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 3.4,
       "minutes_trend": "down",
-      "avg_minutes_last3": 44.0,
-      "injury": null,
-      "is_dead": true
-    },
-    {
-      "id": 1,
-      "web_name": "Raya",
-      "team": "ARS",
-      "position": 1,
-      "price": 6.2,
-      "is_captain": false,
-      "is_vice": false,
-      "on_bench": true,
-      "form": 1.6,
-      "total_points": 68,
-      "ppm": 10.97,
-      "ownership": 42.7,
-      "is_differential": false,
-      "xgi_per_90": 0.0,
-      "xgc_per_90": 0.94,
-      "starts_per_90": 1.02,
-      "chance_next": 100,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "BOU",
-          "opponent_id": 3,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 16,
-          "opponent": "MUN",
-          "opponent_id": 16,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 17,
-          "opponent": "CRY",
-          "opponent_id": 8,
-          "is_home": false,
-          "difficulty": 2
-        },
-        {
-          "event": 18,
-          "opponent": "FUL",
-          "opponent_id": 10,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 19,
-          "opponent": "IPS",
-          "opponent_id": 12,
-          "is_home": true,
-          "difficulty": 2
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.6,
-      "minutes_trend": "down",
-      "avg_minutes_last3": 60.0,
-      "injury": null,
+      "avg_minutes_last3": 45.0,
+      "injury": {
+        "status": "d",
+        "chance_of_playing_next_round": 75,
+        "news": "Illness - 75% chance of playing"
+      },
       "is_dead": false
-    },
-    {
-      "id": 346,
-      "web_name": "Calvert-Lewin",
-      "team": "LEE",
-      "position": 4,
-      "price": 6.3,
-      "is_captain": false,
-      "is_vice": false,
-      "on_bench": true,
-      "form": 6.6,
-      "total_points": 72,
-      "ppm": 11.43,
-      "ownership": 25.6,
-      "is_differential": false,
-      "xgi_per_90": 0.57,
-      "xgc_per_90": 1.11,
-      "starts_per_90": 1.04,
-      "chance_next": 100,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "LIV",
-          "opponent_id": 14,
-          "is_home": false,
-          "difficulty": 4
-        },
-        {
-          "event": 16,
-          "opponent": "FUL",
-          "opponent_id": 10,
-          "is_home": true,
-          "difficulty": 2
-        },
-        {
-          "event": 17,
-          "opponent": "AVL",
-          "opponent_id": 2,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 18,
-          "opponent": "HUL",
-          "opponent_id": 11,
-          "is_home": false,
-          "difficulty": 2
-        },
-        {
-          "event": 19,
-          "opponent": "EVE",
-          "opponent_id": 9,
-          "is_home": true,
-          "difficulty": 3
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.8,
-      "minutes_trend": "flat",
-      "avg_minutes_last3": 90.0,
-      "injury": null,
-      "is_dead": false
-    },
-    {
-      "id": 8,
-      "web_name": "Calafiori",
-      "team": "ARS",
-      "position": 2,
-      "price": 5.6,
-      "is_captain": false,
-      "is_vice": false,
-      "on_bench": true,
-      "form": 0.6,
-      "total_points": 60,
-      "ppm": 10.71,
-      "ownership": 40.7,
-      "is_differential": false,
-      "xgi_per_90": 0.22,
-      "xgc_per_90": 0.91,
-      "starts_per_90": 1.12,
-      "chance_next": 100,
-      "prior_season_fallback": null,
-      "fixture_run": [
-        {
-          "event": 15,
-          "opponent": "BOU",
-          "opponent_id": 3,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 16,
-          "opponent": "MUN",
-          "opponent_id": 16,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
-          "event": 17,
-          "opponent": "CRY",
-          "opponent_id": 8,
-          "is_home": false,
-          "difficulty": 2
-        },
-        {
-          "event": 18,
-          "opponent": "FUL",
-          "opponent_id": 10,
-          "is_home": false,
-          "difficulty": 3
-        },
-        {
-          "event": 19,
-          "opponent": "IPS",
-          "opponent_id": 12,
-          "is_home": true,
-          "difficulty": 2
-        }
-      ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.6,
-      "minutes_trend": "flat",
-      "avg_minutes_last3": 20.0,
-      "injury": null,
-      "is_dead": true
     },
     {
       "id": 31,
       "web_name": "Konsa",
       "team": "ARS",
       "position": 2,
-      "price": 4.7,
+      "price": 4.6,
       "is_captain": false,
       "is_vice": false,
       "on_bench": true,
       "form": 1.0,
       "total_points": 62,
-      "ppm": 13.19,
-      "ownership": 20.5,
+      "ppm": 13.48,
+      "ownership": 18.9,
       "is_differential": false,
       "xgi_per_90": 0.07,
       "xgc_per_90": 1.02,
@@ -907,18 +911,11 @@
       "prior_season_fallback": null,
       "fixture_run": [
         {
-          "event": 15,
-          "opponent": "BOU",
-          "opponent_id": 3,
-          "is_home": true,
-          "difficulty": 3
-        },
-        {
           "event": 16,
           "opponent": "MUN",
           "opponent_id": 16,
           "is_home": true,
-          "difficulty": 3
+          "difficulty": 2
         },
         {
           "event": 17,
@@ -932,7 +929,7 @@
           "opponent": "FUL",
           "opponent_id": 10,
           "is_home": false,
-          "difficulty": 3
+          "difficulty": 2
         },
         {
           "event": 19,
@@ -940,10 +937,17 @@
           "opponent_id": 12,
           "is_home": true,
           "difficulty": 2
+        },
+        {
+          "event": 20,
+          "opponent": "BRE",
+          "opponent_id": 4,
+          "is_home": true,
+          "difficulty": 3
         }
       ],
-      "has_easy_run": false,
-      "avg_fdr_next5": 2.6,
+      "has_easy_run": true,
+      "avg_fdr_next5": 2.2,
       "minutes_trend": "flat",
       "avg_minutes_last3": 30.0,
       "injury": null,
@@ -966,19 +970,9 @@
   ],
   "dead_players": [
     {
-      "id": 515,
-      "web_name": "Maddison",
-      "reason": "ממוצע 23.3 דקות ב-3 המשחקים האחרונים"
-    },
-    {
-      "id": 166,
-      "web_name": "N.Jackson",
-      "reason": "ממוצע 44.0 דקות ב-3 המשחקים האחרונים"
-    },
-    {
       "id": 8,
       "web_name": "Calafiori",
-      "reason": "ממוצע 20.0 דקות ב-3 המשחקים האחרונים"
+      "reason": "ממוצע 43.3 דקות ב-3 המשחקים האחרונים"
     },
     {
       "id": 31,
@@ -990,70 +984,49 @@
     {
       "id": 411,
       "web_name": "Haaland",
-      "xpts": 5.92,
+      "xpts": 6.29,
       "confidence": 85,
       "breakdown": {
         "p_play": 1.0,
         "p60": 1.0,
         "p_cameo": 0.0,
         "appearance": 2.0,
-        "goals_pts": 2.78,
-        "assists_pts": 0.18,
+        "goals_pts": 3.08,
+        "assists_pts": 0.21,
         "cs_pts": 0,
-        "bonus_est": 0.95,
+        "bonus_est": 1.0,
         "concede_penalty": 0,
-        "attack_factor": 0.88,
-        "defence_factor_against_us": 1.12,
-        "used_fdr_fallback": true
-      },
-      "reason": "xPts משוער: 5.92, תרומה התקפית צפויה 2.96, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
-    },
-    {
-      "id": 515,
-      "web_name": "Maddison",
-      "xpts": 5.66,
-      "confidence": 85,
-      "breakdown": {
-        "p_play": 1.0,
-        "p60": 1.0,
-        "p_cameo": 0.0,
-        "appearance": 2.0,
-        "goals_pts": 1.85,
-        "assists_pts": 0.27,
-        "cs_pts": 0.47,
-        "bonus_est": 1.07,
-        "concede_penalty": 0,
-        "attack_factor": 1.12,
-        "defence_factor_against_us": 0.88,
-        "used_fdr_fallback": true
-      },
-      "reason": "xPts משוער: 5.66, תרומה התקפית צפויה 2.12, סיכוי שער נקי 0.47, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
-    },
-    {
-      "id": 115,
-      "web_name": "De Cuyper",
-      "xpts": 5.63,
-      "confidence": 85,
-      "breakdown": {
-        "p_play": 1.0,
-        "p60": 1.0,
-        "p_cameo": 0.0,
-        "appearance": 2.0,
-        "goals_pts": 1.56,
-        "assists_pts": 0.66,
-        "cs_pts": 0.97,
-        "bonus_est": 1.16,
-        "concede_penalty": 0.71,
         "attack_factor": 1.0,
         "defence_factor_against_us": 1.0,
         "used_fdr_fallback": true
       },
-      "reason": "xPts משוער: 5.63, תרומה התקפית צפויה 2.22, סיכוי שער נקי 0.97, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
+      "reason": "xPts משוער: 6.29, תרומה התקפית צפויה 3.29, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
+    },
+    {
+      "id": 115,
+      "web_name": "De Cuyper",
+      "xpts": 6.2,
+      "confidence": 85,
+      "breakdown": {
+        "p_play": 1.0,
+        "p60": 1.0,
+        "p_cameo": 0.0,
+        "appearance": 2.0,
+        "goals_pts": 1.75,
+        "assists_pts": 0.71,
+        "cs_pts": 1.2,
+        "bonus_est": 1.16,
+        "concede_penalty": 0.6,
+        "attack_factor": 1.12,
+        "defence_factor_against_us": 0.88,
+        "used_fdr_fallback": true
+      },
+      "reason": "xPts משוער: 6.2, תרומה התקפית צפויה 2.46, סיכוי שער נקי 1.2, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
     },
     {
       "id": 366,
       "web_name": "Wirtz",
-      "xpts": 5.39,
+      "xpts": 5.41,
       "confidence": 85,
       "breakdown": {
         "p_play": 1.0,
@@ -1063,82 +1036,103 @@
         "goals_pts": 1.2,
         "assists_pts": 0.81,
         "cs_pts": 0.3,
-        "bonus_est": 1.08,
+        "bonus_est": 1.11,
         "concede_penalty": 0,
         "attack_factor": 1.0,
         "defence_factor_against_us": 1.0,
         "used_fdr_fallback": true
       },
-      "reason": "xPts משוער: 5.39, תרומה התקפית צפויה 2.01, סיכוי שער נקי 0.3, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
+      "reason": "xPts משוער: 5.41, תרומה התקפית צפויה 2.01, סיכוי שער נקי 0.3, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
     },
     {
-      "id": 112,
-      "web_name": "Van Hecke",
-      "xpts": 5.31,
+      "id": 515,
+      "web_name": "Maddison",
+      "xpts": 5.34,
       "confidence": 85,
       "breakdown": {
         "p_play": 1.0,
         "p60": 1.0,
         "p_cameo": 0.0,
         "appearance": 2.0,
-        "goals_pts": 0.87,
-        "assists_pts": 0.24,
-        "cs_pts": 1.55,
-        "bonus_est": 1.13,
-        "concede_penalty": 0.48,
+        "goals_pts": 1.5,
+        "assists_pts": 0.48,
+        "cs_pts": 0.35,
+        "bonus_est": 1.03,
+        "concede_penalty": 0,
+        "attack_factor": 0.88,
+        "defence_factor_against_us": 1.12,
+        "used_fdr_fallback": true
+      },
+      "reason": "xPts משוער: 5.34, תרומה התקפית צפויה 1.98, סיכוי שער נקי 0.35, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
+    },
+    {
+      "id": 8,
+      "web_name": "Calafiori",
+      "xpts": 5.26,
+      "confidence": 85,
+      "breakdown": {
+        "p_play": 1.0,
+        "p60": 1.0,
+        "p_cameo": 0.0,
+        "appearance": 2.0,
+        "goals_pts": 0.74,
+        "assists_pts": 0.34,
+        "cs_pts": 1.7,
+        "bonus_est": 0.91,
+        "concede_penalty": 0.43,
         "attack_factor": 1.12,
         "defence_factor_against_us": 0.88,
         "used_fdr_fallback": true
       },
-      "reason": "xPts משוער: 5.31, תרומה התקפית צפויה 1.11, סיכוי שער נקי 1.55, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
+      "reason": "xPts משוער: 5.26, תרומה התקפית צפויה 1.08, סיכוי שער נקי 1.7, מבוסס FDR - נתוני חוזק קבוצה עדיין לא זמינים העונה"
     }
   ],
   "transfer_suggestions": [
     {
       "out": {
-        "id": 515,
-        "web_name": "Maddison",
-        "price": 6.2
-      },
-      "in": {
-        "id": 95,
-        "web_name": "O.Dango",
-        "price": 6.2
-      },
-      "cost_delta": 0.0,
-      "reason": "דקות משחק נמוכות"
-    },
-    {
-      "out": {
-        "id": 166,
-        "web_name": "N.Jackson",
-        "price": 7.1
-      },
-      "in": {
-        "id": 295,
-        "web_name": "McBurnie",
+        "id": 8,
+        "web_name": "Calafiori",
         "price": 5.6
       },
-      "cost_delta": -1.5,
-      "reason": "פורם נמוך (1.4) · דקות משחק נמוכות"
+      "in": {
+        "id": 60,
+        "web_name": "Hill",
+        "price": 5.9
+      },
+      "cost_delta": 0.3,
+      "reason": "פורם נמוך (1.6) · דקות משחק נמוכות"
     },
     {
       "out": {
-        "id": 1,
-        "web_name": "Raya",
-        "price": 6.2
+        "id": 112,
+        "web_name": "Van Hecke",
+        "price": 5.3
       },
       "in": {
-        "id": 82,
-        "web_name": "Kelleher",
-        "price": 5.0
+        "id": 60,
+        "web_name": "Hill",
+        "price": 5.9
       },
-      "cost_delta": -1.2,
-      "reason": "פורם נמוך (1.6)"
+      "cost_delta": 0.6,
+      "reason": "בעיית זמינות (d)"
+    },
+    {
+      "out": {
+        "id": 31,
+        "web_name": "Konsa",
+        "price": 4.6
+      },
+      "in": {
+        "id": 60,
+        "web_name": "Hill",
+        "price": 5.9
+      },
+      "cost_delta": 1.3,
+      "reason": "פורם נמוך (1.0) · דקות משחק נמוכות"
     }
   ],
   "rating": {
-    "score": 4.4,
-    "reason": "PPM ממוצע 11.34, 4 שחקנים עם בעיית זמינות/דקות, 2 אזהרות חשיפה"
+    "score": 5.5,
+    "reason": "PPM ממוצע 11.83, 2 שחקנים עם בעיית זמינות/דקות, 1 סימני שאלה לפציעה, 2 אזהרות חשיפה"
   }
 }
