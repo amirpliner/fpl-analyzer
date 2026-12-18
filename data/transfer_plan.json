@@ -2,7 +2,7 @@
   "horizon": 3,
   "beam_width": 50,
   "from_gameweek": 15,
-  "baseline_xpts": 124.44,
+  "baseline_xpts": 126.02,
   "routes": [
     {
       "weekly_plan": [
@@ -29,28 +29,28 @@
             }
           ],
           "hits": 0,
-          "xi_score": 68.26,
+          "xi_score": 68.88,
           "captain": "Mateta"
         },
         {
           "week": 3,
           "transfers": [
             {
-              "out": "Hall",
-              "in": "Pedro Porro",
-              "cost_delta": 0.1
+              "out": "Barnes",
+              "in": "Mbeumo",
+              "cost_delta": 1.1
             }
           ],
           "hits": 0,
-          "xi_score": 69.96,
+          "xi_score": 70.55,
           "captain": "Hinshelwood"
         }
       ],
       "total_transfers": 3,
       "total_hits": 0,
-      "final_bank": 1.4,
-      "total_xpts": 138.22,
-      "net_gain_vs_hold": 13.78
+      "final_bank": 0.4,
+      "total_xpts": 139.43,
+      "net_gain_vs_hold": 13.41
     },
     {
       "weekly_plan": [
@@ -77,16 +77,16 @@
             }
           ],
           "hits": 0,
-          "xi_score": 68.26,
+          "xi_score": 68.88,
           "captain": "Mateta"
         },
         {
           "week": 3,
           "transfers": [
             {
-              "out": "Van Hecke",
+              "out": "Hall",
               "in": "Pedro Porro",
-              "cost_delta": 0.0
+              "cost_delta": 0.1
             }
           ],
           "hits": 0,
@@ -96,9 +96,9 @@
       ],
       "total_transfers": 3,
       "total_hits": 0,
-      "final_bank": 1.5,
-      "total_xpts": 138.22,
-      "net_gain_vs_hold": 13.78
+      "final_bank": 1.4,
+      "total_xpts": 138.84,
+      "net_gain_vs_hold": 12.82
     },
     {
       "weekly_plan": [
@@ -113,21 +113,21 @@
           "week": 2,
           "transfers": [],
           "hits": 0,
-          "xi_score": 61.79,
+          "xi_score": 62.41,
           "captain": "Haaland"
         },
         {
           "week": 3,
           "transfers": [],
           "hits": 0,
-          "xi_score": 62.65,
+          "xi_score": 63.61,
           "captain": "Haaland"
         }
       ],
       "total_transfers": 0,
       "total_hits": 0,
       "final_bank": 2.3,
-      "total_xpts": 124.44,
+      "total_xpts": 126.02,
       "net_gain_vs_hold": 0.0
     }
   ]
