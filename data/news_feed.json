@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "id": 282,
+      "web_name": "Giles",
+      "team": 11,
+      "news": "Calf injury - Expected back 26 Dec",
+      "news_added": "2026-12-17T22:00:06.258956Z",
+      "chance_of_playing_next_round": 0
+    },
+    {
       "id": 346,
       "web_name": "Calvert-Lewin",
       "team": 13,
@@ -151,14 +159,6 @@
       "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-12T21:00:05.788155Z",
       "chance_of_playing_next_round": 75
-    },
-    {
-      "id": 454,
-      "web_name": "Elanga",
-      "team": 17,
-      "news": "Illness - 75% chance of playing",
-      "news_added": "2026-12-12T21:00:05.776843Z",
-      "chance_of_playing_next_round": 75
     }
   ],
   "hot_players": [
@@ -166,15 +166,15 @@
       "id": 15,
       "web_name": "Ødegaard",
       "team": 1,
-      "net_transfers": 264566,
+      "net_transfers": 272545,
       "form": 5.0,
-      "owned": 17.0
+      "owned": 17.1
     },
     {
       "id": 60,
       "web_name": "Hill",
       "team": 3,
-      "net_transfers": 218689,
+      "net_transfers": 223941,
       "form": 7.0,
       "owned": 11.7
     },
@@ -182,7 +182,7 @@
       "id": 334,
       "web_name": "Muharemović",
       "team": 13,
-      "net_transfers": 183897,
+      "net_transfers": 187674,
       "form": 4.6,
       "owned": 13.6
     },
@@ -190,7 +190,7 @@
       "id": 346,
       "web_name": "Calvert-Lewin",
       "team": 13,
-      "net_transfers": 167256,
+      "net_transfers": 163858,
       "form": 6.6,
       "owned": 27.0
     },
@@ -198,47 +198,47 @@
       "id": 79,
       "web_name": "Evanilson",
       "team": 3,
-      "net_transfers": 127657,
+      "net_transfers": 133204,
       "form": 3.8,
-      "owned": 31.7
-    },
-    {
-      "id": 40,
-      "web_name": "Rogers",
-      "team": 6,
-      "net_transfers": 108344,
-      "form": 4.4,
-      "owned": 41.3
+      "owned": 31.8
     },
     {
       "id": 124,
       "web_name": "Groß",
       "team": 5,
-      "net_transfers": 107629,
+      "net_transfers": 110636,
       "form": 4.4,
       "owned": 48.9
     },
     {
-      "id": 86,
-      "web_name": "Lewis-Potter",
-      "team": 4,
-      "net_transfers": 92936,
-      "form": 6.4,
-      "owned": 3.5
+      "id": 40,
+      "web_name": "Rogers",
+      "team": 6,
+      "net_transfers": 110236,
+      "form": 4.4,
+      "owned": 41.3
     },
     {
       "id": 504,
       "web_name": "Vuskovic",
       "team": 5,
-      "net_transfers": 92763,
+      "net_transfers": 95039,
       "form": 3.8,
       "owned": 14.0
+    },
+    {
+      "id": 86,
+      "web_name": "Lewis-Potter",
+      "team": 4,
+      "net_transfers": 94494,
+      "form": 6.4,
+      "owned": 3.5
     },
     {
       "id": 156,
       "web_name": "Neto",
       "team": 6,
-      "net_transfers": 85307,
+      "net_transfers": 86674,
       "form": 6.0,
       "owned": 4.7
     }
